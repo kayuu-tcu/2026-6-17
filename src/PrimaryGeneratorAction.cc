@@ -75,51 +75,51 @@ G4double excitEnergy = 0.0 * keV;
 // fIons.push_back(G4IonTable::GetIonTable()->GetIon(22, 48, excitEnergy)); // Ti-48
 // fIons.push_back(G4IonTable::GetIonTable()->GetIon(23, 51, excitEnergy)); // V-51
 // fIons.push_back(G4IonTable::GetIonTable()->GetIon(24, 52, excitEnergy)); // Cr-52
- fIons.push_back(G4IonTable::GetIonTable()->GetIon(25, 55, excitEnergy)); // Mn-55
+//  fIons.push_back(G4IonTable::GetIonTable()->GetIon(25, 55, excitEnergy)); // Mn-55
 // //  fIons.push_back(G4IonTable::GetIonTable()->GetIon(25, 52, excitEnergy));
 //  fIons.push_back(G4IonTable::GetIonTable()->GetIon(25, 53, excitEnergy));
 //  fIons.push_back(G4IonTable::GetIonTable()->GetIon(25, 54, excitEnergy));
  //  fIons.push_back(G4IonTable::GetIonTable()->GetIon(25, 56, excitEnergy));
- fIons.push_back(G4IonTable::GetIonTable()->GetIon(26, 56, excitEnergy)); // Fe-56
- fIons.push_back(G4IonTable::GetIonTable()->GetIon(26, 53, excitEnergy));
- fIons.push_back(G4IonTable::GetIonTable()->GetIon(26, 54, excitEnergy));
- fIons.push_back(G4IonTable::GetIonTable()->GetIon(26, 55, excitEnergy));
- fIons.push_back(G4IonTable::GetIonTable()->GetIon(26, 57, excitEnergy));
-  fIons.push_back(G4IonTable::GetIonTable()->GetIon(27, 59, excitEnergy)); // Co-59
- fIons.push_back(G4IonTable::GetIonTable()->GetIon(28, 58, excitEnergy)); // Ni-58
- fIons.push_back(G4IonTable::GetIonTable()->GetIon(29, 63, excitEnergy)); // Cu-63
- fIons.push_back(G4IonTable::GetIonTable()->GetIon(30, 64, excitEnergy)); // Zn-64
-fIons.push_back(G4IonTable::GetIonTable()->GetIon(31, 69, excitEnergy)); // Ga-69
-fIons.push_back(G4IonTable::GetIonTable()->GetIon(32, 74, excitEnergy)); // Ge-74
-fIons.push_back(G4IonTable::GetIonTable()->GetIon(33, 75, excitEnergy)); // As-75
-fIons.push_back(G4IonTable::GetIonTable()->GetIon(34, 80, excitEnergy)); // Se-80
-fIons.push_back(G4IonTable::GetIonTable()->GetIon(35, 79, excitEnergy)); // Br-79
-fIons.push_back(G4IonTable::GetIonTable()->GetIon(36, 84, excitEnergy)); // Kr-84
-fIons.push_back(G4IonTable::GetIonTable()->GetIon(37, 85, excitEnergy)); // Rb-85
-fIons.push_back(G4IonTable::GetIonTable()->GetIon(38, 88, excitEnergy)); // Sr-88
-fIons.push_back(G4IonTable::GetIonTable()->GetIon(39, 89, excitEnergy)); // Y-89
-fIons.push_back(G4IonTable::GetIonTable()->GetIon(40, 90, excitEnergy)); // Zr-90
-fIons.push_back(G4IonTable::GetIonTable()->GetIon(41, 93, excitEnergy)); // Nb-93
-fIons.push_back(G4IonTable::GetIonTable()->GetIon(42, 98, excitEnergy)); // Mo-98
-fIons.push_back(G4IonTable::GetIonTable()->GetIon(43, 99, excitEnergy)); // Tc-99（常用放射性核）
-fIons.push_back(G4IonTable::GetIonTable()->GetIon(44, 102, excitEnergy)); // Ru-102
-fIons.push_back(G4IonTable::GetIonTable()->GetIon(45, 103, excitEnergy)); // Rh-103
-fIons.push_back(G4IonTable::GetIonTable()->GetIon(46, 106, excitEnergy)); // Pd-106
-fIons.push_back(G4IonTable::GetIonTable()->GetIon(47, 107, excitEnergy)); // Ag-107
-fIons.push_back(G4IonTable::GetIonTable()->GetIon(48, 114, excitEnergy)); // Cd-114
-fIons.push_back(G4IonTable::GetIonTable()->GetIon(49, 115, excitEnergy)); // In-115
-fIons.push_back(G4IonTable::GetIonTable()->GetIon(50, 120, excitEnergy)); // Sn-120
-fIons.push_back(G4IonTable::GetIonTable()->GetIon(51, 121, excitEnergy)); // Sb-121
-fIons.push_back(G4IonTable::GetIonTable()->GetIon(52, 130, excitEnergy)); // Te-130
-fIons.push_back(G4IonTable::GetIonTable()->GetIon(53, 127, excitEnergy)); // I-127
-fIons.push_back(G4IonTable::GetIonTable()->GetIon(54, 132, excitEnergy)); // Xe-132
-fIons.push_back(G4IonTable::GetIonTable()->GetIon(55, 133, excitEnergy)); // Cs-133
-fIons.push_back(G4IonTable::GetIonTable()->GetIon(56, 138, excitEnergy)); // Ba-138
+//  fIons.push_back(G4IonTable::GetIonTable()->GetIon(26, 56, excitEnergy)); // Fe-56
+//  fIons.push_back(G4IonTable::GetIonTable()->GetIon(26, 53, excitEnergy));
+//  fIons.push_back(G4IonTable::GetIonTable()->GetIon(26, 54, excitEnergy));
+//  fIons.push_back(G4IonTable::GetIonTable()->GetIon(26, 55, excitEnergy));
+//  fIons.push_back(G4IonTable::GetIonTable()->GetIon(26, 57, excitEnergy));
+//   fIons.push_back(G4IonTable::GetIonTable()->GetIon(27, 59, excitEnergy)); // Co-59
+//  fIons.push_back(G4IonTable::GetIonTable()->GetIon(28, 58, excitEnergy)); // Ni-58
+//  fIons.push_back(G4IonTable::GetIonTable()->GetIon(29, 63, excitEnergy)); // Cu-63
+//  fIons.push_back(G4IonTable::GetIonTable()->GetIon(30, 64, excitEnergy)); // Zn-64
+// fIons.push_back(G4IonTable::GetIonTable()->GetIon(31, 69, excitEnergy)); // Ga-69
+// fIons.push_back(G4IonTable::GetIonTable()->GetIon(32, 74, excitEnergy)); // Ge-74
+// fIons.push_back(G4IonTable::GetIonTable()->GetIon(33, 75, excitEnergy)); // As-75
+// fIons.push_back(G4IonTable::GetIonTable()->GetIon(34, 80, excitEnergy)); // Se-80
+// fIons.push_back(G4IonTable::GetIonTable()->GetIon(35, 79, excitEnergy)); // Br-79
+// fIons.push_back(G4IonTable::GetIonTable()->GetIon(36, 84, excitEnergy)); // Kr-84
+// fIons.push_back(G4IonTable::GetIonTable()->GetIon(37, 85, excitEnergy)); // Rb-85
+// fIons.push_back(G4IonTable::GetIonTable()->GetIon(38, 88, excitEnergy)); // Sr-88
+// fIons.push_back(G4IonTable::GetIonTable()->GetIon(39, 89, excitEnergy)); // Y-89
+// fIons.push_back(G4IonTable::GetIonTable()->GetIon(40, 90, excitEnergy)); // Zr-90
+// fIons.push_back(G4IonTable::GetIonTable()->GetIon(41, 93, excitEnergy)); // Nb-93
+// fIons.push_back(G4IonTable::GetIonTable()->GetIon(42, 98, excitEnergy)); // Mo-98
+// fIons.push_back(G4IonTable::GetIonTable()->GetIon(43, 99, excitEnergy)); // Tc-99（常用放射性核）
+// fIons.push_back(G4IonTable::GetIonTable()->GetIon(44, 102, excitEnergy)); // Ru-102
+// fIons.push_back(G4IonTable::GetIonTable()->GetIon(45, 103, excitEnergy)); // Rh-103
+// fIons.push_back(G4IonTable::GetIonTable()->GetIon(46, 106, excitEnergy)); // Pd-106
+// fIons.push_back(G4IonTable::GetIonTable()->GetIon(47, 107, excitEnergy)); // Ag-107
+// fIons.push_back(G4IonTable::GetIonTable()->GetIon(48, 114, excitEnergy)); // Cd-114
+// fIons.push_back(G4IonTable::GetIonTable()->GetIon(49, 115, excitEnergy)); // In-115
+// fIons.push_back(G4IonTable::GetIonTable()->GetIon(50, 120, excitEnergy)); // Sn-120
+// fIons.push_back(G4IonTable::GetIonTable()->GetIon(51, 121, excitEnergy)); // Sb-121
+// fIons.push_back(G4IonTable::GetIonTable()->GetIon(52, 130, excitEnergy)); // Te-130
+// fIons.push_back(G4IonTable::GetIonTable()->GetIon(53, 127, excitEnergy)); // I-127
+// fIons.push_back(G4IonTable::GetIonTable()->GetIon(54, 132, excitEnergy)); // Xe-132
+// fIons.push_back(G4IonTable::GetIonTable()->GetIon(55, 133, excitEnergy)); // Cs-133
+// fIons.push_back(G4IonTable::GetIonTable()->GetIon(56, 138, excitEnergy)); // Ba-138
 fIons.push_back(G4IonTable::GetIonTable()->GetIon(57, 139, excitEnergy)); // La-139
 fIons.push_back(G4IonTable::GetIonTable()->GetIon(58, 140, excitEnergy)); // Ce-140
 fIons.push_back(G4IonTable::GetIonTable()->GetIon(59, 141, excitEnergy)); // Pr-141
  fIons.push_back(G4IonTable::GetIonTable()->GetIon(60, 142, excitEnergy)); // Nd-142
-// fIons.push_back(G4IonTable::GetIonTable()->GetIon(60, 142, excitEnergy)); // Nd-142
+fIons.push_back(G4IonTable::GetIonTable()->GetIon(60, 142, excitEnergy)); // Nd-142
 // fIons.push_back(G4IonTable::GetIonTable()->GetIon(61, 145, excitEnergy)); // Pm-145
 // fIons.push_back(G4IonTable::GetIonTable()->GetIon(62, 152, excitEnergy)); // Sm-152
 // fIons.push_back(G4IonTable::GetIonTable()->GetIon(63, 153, excitEnergy)); // Eu-153

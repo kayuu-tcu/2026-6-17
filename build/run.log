@@ -873,69 +873,42 @@ G4VDecayChannel::FillDaughters() - [ eta_prime ]0:omega is not defined !!
 --> G4TaskRunManager::CreateAndStartWorkers() --> Initializing workers...
 =========================================================================
 
-G4WT28 > /run/verbose 2
-G4WT28 > /process/verbose 0
-G4WT28 > /run/initialize 
-G4WT28 > /run/physicsModified 
-G4WT28 > /control/verbose 2
-G4WT28 > /run/verbose 2
-G4WT28 > /process/verbose 0
-G4WT28 > /run/initialize 
-G4WT28 > /run/physicsModified 
-G4WT2 > /run/verbose 2
-G4WT2 > /process/verbose 0
-G4WT2 > /run/initialize 
-G4WT2 > /run/physicsModified 
-G4WT2 > /control/verbose 2
-G4WT2 > /run/verbose 2
-G4WT2 > /process/verbose 0
-G4WT2 > /run/initialize 
-G4WT2 > /run/physicsModified 
-G4WT27 > /run/verbose 2
-G4WT27 > /process/verbose 0
-G4WT27 > /run/initialize 
-G4WT27 > /run/physicsModified 
-G4WT27 > /control/verbose 2
-G4WT27 > /run/verbose 2
-G4WT27 > /process/verbose 0
-G4WT27 > /run/initialize 
-G4WT27 > /run/physicsModified 
-G4WT8 > /run/verbose 2
-G4WT8 > /process/verbose 0
-G4WT8 > /run/initialize 
-G4WT8 > /run/physicsModified 
-G4WT8 > /control/verbose 2
-G4WT8 > /run/verbose 2
-G4WT8 > /process/verbose 0
-G4WT8 > /run/initialize 
-G4WT8 > /run/physicsModified 
-G4WT19 > /run/verbose 2
-G4WT19 > /process/verbose 0
-G4WT19 > /run/initialize 
-G4WT19 > /run/physicsModified 
-G4WT19 > /control/verbose 2
-G4WT19 > /run/verbose 2
-G4WT19 > /process/verbose 0
-G4WT19 > /run/initialize 
-G4WT19 > /run/physicsModified 
-G4WT24 > /run/verbose 2
-G4WT24 > /process/verbose 0
-G4WT24 > /run/initialize 
-G4WT24 > /run/physicsModified 
-G4WT24 > /control/verbose 2
-G4WT24 > /run/verbose 2
-G4WT24 > /process/verbose 0
-G4WT24 > /run/initialize 
-G4WT24 > /run/physicsModified 
-G4WT0 > /run/verbose 2
-G4WT0 > /process/verbose 0
-G4WT0 > /run/initialize 
-G4WT0 > /run/physicsModified 
-G4WT0 > /control/verbose 2
-G4WT0 > /run/verbose 2
-G4WT0 > /process/verbose 0
-G4WT0 > /run/initialize 
-G4WT0 > /run/physicsModified 
+G4WT26 > /run/verbose 2
+G4WT26 > /process/verbose 0
+G4WT26 > /run/initialize 
+G4WT26 > /run/physicsModified 
+G4WT26 > /control/verbose 2
+G4WT26 > /run/verbose 2
+G4WT26 > /process/verbose 0
+G4WT26 > /run/initialize 
+G4WT26 > /run/physicsModified 
+G4WT25 > /run/verbose 2
+G4WT25 > /process/verbose 0
+G4WT25 > /run/initialize 
+G4WT25 > /run/physicsModified 
+G4WT25 > /control/verbose 2
+G4WT25 > /run/verbose 2
+G4WT25 > /process/verbose 0
+G4WT25 > /run/initialize 
+G4WT25 > /run/physicsModified 
+G4WT29 > /run/verbose 2
+G4WT29 > /process/verbose 0
+G4WT29 > /run/initialize 
+G4WT29 > /run/physicsModified 
+G4WT29 > /control/verbose 2
+G4WT29 > /run/verbose 2
+G4WT29 > /process/verbose 0
+G4WT29 > /run/initialize 
+G4WT29 > /run/physicsModified 
+G4WT31 > /run/verbose 2
+G4WT31 > /process/verbose 0
+G4WT31 > /run/initialize 
+G4WT31 > /run/physicsModified 
+G4WT31 > /control/verbose 2
+G4WT31 > /run/verbose 2
+G4WT31 > /process/verbose 0
+G4WT31 > /run/initialize 
+G4WT31 > /run/physicsModified 
 G4WT30 > /run/verbose 2
 G4WT30 > /process/verbose 0
 G4WT30 > /run/initialize 
@@ -954,33 +927,6 @@ G4WT14 > /run/verbose 2
 G4WT14 > /process/verbose 0
 G4WT14 > /run/initialize 
 G4WT14 > /run/physicsModified 
-G4WT31 > /run/verbose 2
-G4WT31 > /process/verbose 0
-G4WT31 > /run/initialize 
-G4WT31 > /run/physicsModified 
-G4WT31 > /control/verbose 2
-G4WT31 > /run/verbose 2
-G4WT31 > /process/verbose 0
-G4WT31 > /run/initialize 
-G4WT31 > /run/physicsModified 
-G4WT9 > /run/verbose 2
-G4WT9 > /process/verbose 0
-G4WT9 > /run/initialize 
-G4WT9 > /run/physicsModified 
-G4WT9 > /control/verbose 2
-G4WT9 > /run/verbose 2
-G4WT9 > /process/verbose 0
-G4WT9 > /run/initialize 
-G4WT9 > /run/physicsModified 
-G4WT29 > /run/verbose 2
-G4WT29 > /process/verbose 0
-G4WT29 > /run/initialize 
-G4WT29 > /run/physicsModified 
-G4WT29 > /control/verbose 2
-G4WT29 > /run/verbose 2
-G4WT29 > /process/verbose 0
-G4WT29 > /run/initialize 
-G4WT29 > /run/physicsModified 
 G4WT17 > /run/verbose 2
 G4WT17 > /process/verbose 0
 G4WT17 > /run/initialize 
@@ -990,114 +936,6 @@ G4WT17 > /run/verbose 2
 G4WT17 > /process/verbose 0
 G4WT17 > /run/initialize 
 G4WT17 > /run/physicsModified 
-G4WT23 > /run/verbose 2
-G4WT23 > /process/verbose 0
-G4WT23 > /run/initialize 
-G4WT23 > /run/physicsModified 
-G4WT23 > /control/verbose 2
-G4WT23 > /run/verbose 2
-G4WT23 > /process/verbose 0
-G4WT23 > /run/initialize 
-G4WT23 > /run/physicsModified 
-G4WT5 > /run/verbose 2
-G4WT5 > /process/verbose 0
-G4WT5 > /run/initialize 
-G4WT5 > /run/physicsModified 
-G4WT5 > /control/verbose 2
-G4WT5 > /run/verbose 2
-G4WT5 > /process/verbose 0
-G4WT5 > /run/initialize 
-G4WT5 > /run/physicsModified 
-G4WT1 > /run/verbose 2
-G4WT1 > /process/verbose 0
-G4WT1 > /run/initialize 
-G4WT1 > /run/physicsModified 
-G4WT1 > /control/verbose 2
-G4WT1 > /run/verbose 2
-G4WT1 > /process/verbose 0
-G4WT1 > /run/initialize 
-G4WT1 > /run/physicsModified 
-G4WT18 > /run/verbose 2
-G4WT18 > /process/verbose 0
-G4WT18 > /run/initialize 
-G4WT18 > /run/physicsModified 
-G4WT18 > /control/verbose 2
-G4WT18 > /run/verbose 2
-G4WT18 > /process/verbose 0
-G4WT18 > /run/initialize 
-G4WT18 > /run/physicsModified 
-G4WT7 > /run/verbose 2
-G4WT7 > /process/verbose 0
-G4WT7 > /run/initialize 
-G4WT7 > /run/physicsModified 
-G4WT7 > /control/verbose 2
-G4WT7 > /run/verbose 2
-G4WT7 > /process/verbose 0
-G4WT7 > /run/initialize 
-G4WT7 > /run/physicsModified 
-G4WT26 > /run/verbose 2
-G4WT26 > /process/verbose 0
-G4WT26 > /run/initialize 
-G4WT26 > /run/physicsModified 
-G4WT26 > /control/verbose 2
-G4WT26 > /run/verbose 2
-G4WT26 > /process/verbose 0
-G4WT26 > /run/initialize 
-G4WT26 > /run/physicsModified 
-G4WT6 > /run/verbose 2
-G4WT6 > /process/verbose 0
-G4WT6 > /run/initialize 
-G4WT6 > /run/physicsModified 
-G4WT6 > /control/verbose 2
-G4WT6 > /run/verbose 2
-G4WT6 > /process/verbose 0
-G4WT6 > /run/initialize 
-G4WT6 > /run/physicsModified 
-G4WT16 > /run/verbose 2
-G4WT16 > /process/verbose 0
-G4WT16 > /run/initialize 
-G4WT16 > /run/physicsModified 
-G4WT16 > /control/verbose 2
-G4WT16 > /run/verbose 2
-G4WT16 > /process/verbose 0
-G4WT16 > /run/initialize 
-G4WT16 > /run/physicsModified 
-G4WT10 > /run/verbose 2
-G4WT10 > /process/verbose 0
-G4WT10 > /run/initialize 
-G4WT10 > /run/physicsModified 
-G4WT10 > /control/verbose 2
-G4WT10 > /run/verbose 2
-G4WT10 > /process/verbose 0
-G4WT10 > /run/initialize 
-G4WT10 > /run/physicsModified 
-G4WT25 > /run/verbose 2
-G4WT25 > /process/verbose 0
-G4WT25 > /run/initialize 
-G4WT25 > /run/physicsModified 
-G4WT25 > /control/verbose 2
-G4WT25 > /run/verbose 2
-G4WT25 > /process/verbose 0
-G4WT25 > /run/initialize 
-G4WT25 > /run/physicsModified 
-G4WT15 > /run/verbose 2
-G4WT15 > /process/verbose 0
-G4WT15 > /run/initialize 
-G4WT15 > /run/physicsModified 
-G4WT15 > /control/verbose 2
-G4WT15 > /run/verbose 2
-G4WT15 > /process/verbose 0
-G4WT15 > /run/initialize 
-G4WT15 > /run/physicsModified 
-G4WT20 > /run/verbose 2
-G4WT20 > /process/verbose 0
-G4WT20 > /run/initialize 
-G4WT20 > /run/physicsModified 
-G4WT20 > /control/verbose 2
-G4WT20 > /run/verbose 2
-G4WT20 > /process/verbose 0
-G4WT20 > /run/initialize 
-G4WT20 > /run/physicsModified 
 G4WT13 > /run/verbose 2
 G4WT13 > /process/verbose 0
 G4WT13 > /run/initialize 
@@ -1116,33 +954,6 @@ G4WT21 > /run/verbose 2
 G4WT21 > /process/verbose 0
 G4WT21 > /run/initialize 
 G4WT21 > /run/physicsModified 
-G4WT4 > /run/verbose 2
-G4WT4 > /process/verbose 0
-G4WT4 > /run/initialize 
-G4WT4 > /run/physicsModified 
-G4WT4 > /control/verbose 2
-G4WT4 > /run/verbose 2
-G4WT4 > /process/verbose 0
-G4WT4 > /run/initialize 
-G4WT4 > /run/physicsModified 
-G4WT22 > /run/verbose 2
-G4WT22 > /process/verbose 0
-G4WT22 > /run/initialize 
-G4WT22 > /run/physicsModified 
-G4WT22 > /control/verbose 2
-G4WT22 > /run/verbose 2
-G4WT22 > /process/verbose 0
-G4WT22 > /run/initialize 
-G4WT22 > /run/physicsModified 
-G4WT12 > /run/verbose 2
-G4WT12 > /process/verbose 0
-G4WT12 > /run/initialize 
-G4WT12 > /run/physicsModified 
-G4WT12 > /control/verbose 2
-G4WT12 > /run/verbose 2
-G4WT12 > /process/verbose 0
-G4WT12 > /run/initialize 
-G4WT12 > /run/physicsModified 
 G4WT11 > /run/verbose 2
 G4WT11 > /process/verbose 0
 G4WT11 > /run/initialize 
@@ -1152,6 +963,150 @@ G4WT11 > /run/verbose 2
 G4WT11 > /process/verbose 0
 G4WT11 > /run/initialize 
 G4WT11 > /run/physicsModified 
+G4WT9 > /run/verbose 2
+G4WT9 > /process/verbose 0
+G4WT9 > /run/initialize 
+G4WT9 > /run/physicsModified 
+G4WT9 > /control/verbose 2
+G4WT9 > /run/verbose 2
+G4WT9 > /process/verbose 0
+G4WT9 > /run/initialize 
+G4WT9 > /run/physicsModified 
+G4WT4 > /run/verbose 2
+G4WT4 > /process/verbose 0
+G4WT4 > /run/initialize 
+G4WT4 > /run/physicsModified 
+G4WT4 > /control/verbose 2
+G4WT4 > /run/verbose 2
+G4WT4 > /process/verbose 0
+G4WT4 > /run/initialize 
+G4WT4 > /run/physicsModified 
+G4WT18 > /run/verbose 2
+G4WT18 > /process/verbose 0
+G4WT18 > /run/initialize 
+G4WT18 > /run/physicsModified 
+G4WT18 > /control/verbose 2
+G4WT18 > /run/verbose 2
+G4WT18 > /process/verbose 0
+G4WT18 > /run/initialize 
+G4WT18 > /run/physicsModified 
+G4WT24 > /run/verbose 2
+G4WT24 > /process/verbose 0
+G4WT24 > /run/initialize 
+G4WT24 > /run/physicsModified 
+G4WT24 > /control/verbose 2
+G4WT24 > /run/verbose 2
+G4WT24 > /process/verbose 0
+G4WT24 > /run/initialize 
+G4WT24 > /run/physicsModified 
+G4WT27 > /run/verbose 2
+G4WT27 > /process/verbose 0
+G4WT27 > /run/initialize 
+G4WT27 > /run/physicsModified 
+G4WT27 > /control/verbose 2
+G4WT27 > /run/verbose 2
+G4WT27 > /process/verbose 0
+G4WT27 > /run/initialize 
+G4WT27 > /run/physicsModified 
+G4WT22 > /run/verbose 2
+G4WT22 > /process/verbose 0
+G4WT22 > /run/initialize 
+G4WT22 > /run/physicsModified 
+G4WT22 > /control/verbose 2
+G4WT22 > /run/verbose 2
+G4WT22 > /process/verbose 0
+G4WT22 > /run/initialize 
+G4WT22 > /run/physicsModified 
+G4WT15 > /run/verbose 2
+G4WT15 > /process/verbose 0
+G4WT15 > /run/initialize 
+G4WT15 > /run/physicsModified 
+G4WT15 > /control/verbose 2
+G4WT15 > /run/verbose 2
+G4WT15 > /process/verbose 0
+G4WT15 > /run/initialize 
+G4WT15 > /run/physicsModified 
+G4WT10 > /run/verbose 2
+G4WT10 > /process/verbose 0
+G4WT10 > /run/initialize 
+G4WT10 > /run/physicsModified 
+G4WT10 > /control/verbose 2
+G4WT10 > /run/verbose 2
+G4WT10 > /process/verbose 0
+G4WT10 > /run/initialize 
+G4WT10 > /run/physicsModified 
+G4WT7 > /run/verbose 2
+G4WT7 > /process/verbose 0
+G4WT7 > /run/initialize 
+G4WT7 > /run/physicsModified 
+G4WT7 > /control/verbose 2
+G4WT7 > /run/verbose 2
+G4WT7 > /process/verbose 0
+G4WT7 > /run/initialize 
+G4WT7 > /run/physicsModified 
+G4WT28 > /run/verbose 2
+G4WT28 > /process/verbose 0
+G4WT28 > /run/initialize 
+G4WT28 > /run/physicsModified 
+G4WT28 > /control/verbose 2
+G4WT28 > /run/verbose 2
+G4WT28 > /process/verbose 0
+G4WT28 > /run/initialize 
+G4WT28 > /run/physicsModified 
+G4WT2 > /run/verbose 2
+G4WT2 > /process/verbose 0
+G4WT2 > /run/initialize 
+G4WT2 > /run/physicsModified 
+G4WT2 > /control/verbose 2
+G4WT2 > /run/verbose 2
+G4WT2 > /process/verbose 0
+G4WT2 > /run/initialize 
+G4WT2 > /run/physicsModified 
+G4WT5 > /run/verbose 2
+G4WT5 > /process/verbose 0
+G4WT5 > /run/initialize 
+G4WT5 > /run/physicsModified 
+G4WT5 > /control/verbose 2
+G4WT5 > /run/verbose 2
+G4WT5 > /process/verbose 0
+G4WT5 > /run/initialize 
+G4WT5 > /run/physicsModified 
+G4WT8 > /run/verbose 2
+G4WT8 > /process/verbose 0
+G4WT8 > /run/initialize 
+G4WT8 > /run/physicsModified 
+G4WT8 > /control/verbose 2
+G4WT8 > /run/verbose 2
+G4WT8 > /process/verbose 0
+G4WT8 > /run/initialize 
+G4WT8 > /run/physicsModified 
+G4WT23 > /run/verbose 2
+G4WT23 > /process/verbose 0
+G4WT23 > /run/initialize 
+G4WT23 > /run/physicsModified 
+G4WT23 > /control/verbose 2
+G4WT23 > /run/verbose 2
+G4WT23 > /process/verbose 0
+G4WT23 > /run/initialize 
+G4WT23 > /run/physicsModified 
+G4WT19 > /run/verbose 2
+G4WT19 > /process/verbose 0
+G4WT19 > /run/initialize 
+G4WT19 > /run/physicsModified 
+G4WT19 > /control/verbose 2
+G4WT19 > /run/verbose 2
+G4WT19 > /process/verbose 0
+G4WT19 > /run/initialize 
+G4WT19 > /run/physicsModified 
+G4WT1 > /run/verbose 2
+G4WT1 > /process/verbose 0
+G4WT1 > /run/initialize 
+G4WT1 > /run/physicsModified 
+G4WT1 > /control/verbose 2
+G4WT1 > /run/verbose 2
+G4WT1 > /process/verbose 0
+G4WT1 > /run/initialize 
+G4WT1 > /run/physicsModified 
 G4WT3 > /run/verbose 2
 G4WT3 > /process/verbose 0
 G4WT3 > /run/initialize 
@@ -1161,9 +1116,54 @@ G4WT3 > /run/verbose 2
 G4WT3 > /process/verbose 0
 G4WT3 > /run/initialize 
 G4WT3 > /run/physicsModified 
+G4WT20 > /run/verbose 2
+G4WT20 > /process/verbose 0
+G4WT20 > /run/initialize 
+G4WT20 > /run/physicsModified 
+G4WT20 > /control/verbose 2
+G4WT20 > /run/verbose 2
+G4WT20 > /process/verbose 0
+G4WT20 > /run/initialize 
+G4WT20 > /run/physicsModified 
+G4WT0 > /run/verbose 2
+G4WT0 > /process/verbose 0
+G4WT0 > /run/initialize 
+G4WT0 > /run/physicsModified 
+G4WT0 > /control/verbose 2
+G4WT0 > /run/verbose 2
+G4WT0 > /process/verbose 0
+G4WT0 > /run/initialize 
+G4WT0 > /run/physicsModified 
+G4WT16 > /run/verbose 2
+G4WT16 > /process/verbose 0
+G4WT16 > /run/initialize 
+G4WT16 > /run/physicsModified 
+G4WT16 > /control/verbose 2
+G4WT16 > /run/verbose 2
+G4WT16 > /process/verbose 0
+G4WT16 > /run/initialize 
+G4WT16 > /run/physicsModified 
+G4WT12 > /run/verbose 2
+G4WT12 > /process/verbose 0
+G4WT12 > /run/initialize 
+G4WT12 > /run/physicsModified 
+G4WT12 > /control/verbose 2
+G4WT12 > /run/verbose 2
+G4WT12 > /process/verbose 0
+G4WT12 > /run/initialize 
+G4WT12 > /run/physicsModified 
+G4WT6 > /run/verbose 2
+G4WT6 > /process/verbose 0
+G4WT6 > /run/initialize 
+G4WT6 > /run/physicsModified 
+G4WT6 > /control/verbose 2
+G4WT6 > /run/verbose 2
+G4WT6 > /process/verbose 0
+G4WT6 > /run/initialize 
+G4WT6 > /run/physicsModified 
 #/process/em/lowestElectronEnergy 100 eV
 /run/setCut 0.01 mm
-/run/beamOn 500000
+/run/beamOn 5
 /run/physicsModified
 
 ### ===  Deexcitation model UAtomDeexcitation is activated for 1 region:
@@ -1220,243 +1220,1293 @@ G4GeometryManager::ReportVoxelStats -- Voxel Statistics
 --------------------------------------------------------------------------------
 
 ### Run 0 starts.
-G4WT28 > /run/setCut 0.01 mm
-G4WT20 > /run/setCut 0.01 mm
-G4WT19 > /run/setCut 0.01 mm
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Run10035
+      issued by : G4TaskRunManager::InitializeEventLoop()
+Event modulo is reduced to 1 (was 2) to distribute events to all threads.
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Run10035
+      issued by : G4TaskRunManager::InitializeEventLoop()
+Event modulo is reduced to 1 (was 2) to distribute events to all threads.
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
 G4WT16 > /run/setCut 0.01 mm
-G4WT14 > /run/setCut 0.01 mm
-G4WT20 > /run/physicsModified 
-G4WT19 > /run/physicsModified 
-G4WT14 > /run/physicsModified 
-G4WT16 > /run/physicsModified 
-G4WT30 > /run/setCut 0.01 mm
-G4WT2 > /run/setCut 0.01 mm
-G4WT30 > /run/physicsModified 
+G4WT8 > /run/setCut 0.01 mm
 G4WT26 > /run/setCut 0.01 mm
-G4WT2 > /run/physicsModified 
-G4WT0 > /run/setCut 0.01 mm
-G4WT1 > /run/setCut 0.01 mm
-G4WT0 > /run/physicsModified 
-G4WT23 > /run/setCut 0.01 mm
+G4WT16 > /run/physicsModified 
 G4WT22 > /run/setCut 0.01 mm
+G4WT28 > /run/setCut 0.01 mm
+G4WT23 > /run/setCut 0.01 mm
+G4WT11 > /run/setCut 0.01 mm
+G4WT13 > /run/setCut 0.01 mm
+G4WT11 > /run/physicsModified 
 G4WT23 > /run/physicsModified 
+G4WT19 > /run/setCut 0.01 mm
+G4WT1 > /run/setCut 0.01 mm
+G4WT5 > /run/setCut 0.01 mm
+G4WT12 > /run/setCut 0.01 mm
+G4WT2 > /run/setCut 0.01 mm
+G4WT4 > /run/setCut 0.01 mm
+G4WT5 > /run/physicsModified 
+G4WT2 > /run/physicsModified 
+G4WT18 > /run/setCut 0.01 mm
+G4WT8 > /run/physicsModified 
+G4WT18 > /run/physicsModified 
+G4WT0 > /run/setCut 0.01 mm
+G4WT25 > /run/setCut 0.01 mm
+G4WT14 > /run/setCut 0.01 mm
+G4WT0 > /run/physicsModified 
+G4WT26 > /run/physicsModified 
+G4WT14 > /run/physicsModified 
+G4WT7 > /run/setCut 0.01 mm
 G4WT22 > /run/physicsModified 
 G4WT10 > /run/setCut 0.01 mm
-G4WT5 > /run/setCut 0.01 mm
-G4WT10 > /run/physicsModified 
-G4WT5 > /run/physicsModified 
-G4WT9 > /run/setCut 0.01 mm
-G4WT24 > /run/setCut 0.01 mm
-G4WT9 > /run/physicsModified 
-G4WT24 > /run/physicsModified 
-G4WT28 > /run/physicsModified 
-G4WT4 > /run/setCut 0.01 mm
-G4WT11 > /run/setCut 0.01 mm
-G4WT18 > /run/setCut 0.01 mm
-G4WT26 > /run/physicsModified 
-G4WT18 > /run/physicsModified 
-G4WT11 > /run/physicsModified 
-G4WT3 > /run/setCut 0.01 mm
-G4WT3 > /run/physicsModified 
-G4WT15 > /run/setCut 0.01 mm
-G4WT1 > /run/physicsModified 
-G4WT31 > /run/setCut 0.01 mm
-G4WT13 > /run/setCut 0.01 mm
-G4WT4 > /run/physicsModified 
-G4WT8 > /run/setCut 0.01 mm
-G4WT13 > /run/physicsModified 
-G4WT8 > /run/physicsModified 
-G4WT7 > /run/setCut 0.01 mm
 G4WT7 > /run/physicsModified 
-G4WT29 > /run/setCut 0.01 mm
-G4WT21 > /run/setCut 0.01 mm
-G4WT29 > /run/physicsModified 
-G4WT21 > /run/physicsModified 
+G4WT28 > /run/physicsModified 
+G4WT3 > /run/setCut 0.01 mm
 G4WT17 > /run/setCut 0.01 mm
-G4WT6 > /run/setCut 0.01 mm
-G4WT31 > /run/physicsModified 
-G4WT17 > /run/physicsModified 
+G4WT31 > /run/setCut 0.01 mm
+G4WT15 > /run/setCut 0.01 mm
+G4WT24 > /run/setCut 0.01 mm
 G4WT15 > /run/physicsModified 
-G4WT12 > /run/setCut 0.01 mm
+G4WT24 > /run/physicsModified 
+G4WT21 > /run/setCut 0.01 mm
+G4WT31 > /run/physicsModified 
 G4WT27 > /run/setCut 0.01 mm
-G4WT25 > /run/setCut 0.01 mm
-G4WT27 > /run/physicsModified 
-G4WT6 > /run/physicsModified 
-G4WT25 > /run/physicsModified 
+G4WT30 > /run/setCut 0.01 mm
+G4WT1 > /run/physicsModified 
+G4WT19 > /run/physicsModified 
 G4WT12 > /run/physicsModified 
+G4WT29 > /run/setCut 0.01 mm
+G4WT9 > /run/setCut 0.01 mm
+G4WT4 > /run/physicsModified 
+G4WT29 > /run/physicsModified 
+G4WT25 > /run/physicsModified 
+G4WT10 > /run/physicsModified 
+G4WT3 > /run/physicsModified 
+G4WT17 > /run/physicsModified 
+G4WT6 > /run/setCut 0.01 mm
+G4WT13 > /run/physicsModified 
+G4WT21 > /run/physicsModified 
+G4WT6 > /run/physicsModified 
+G4WT27 > /run/physicsModified 
+G4WT30 > /run/physicsModified 
+G4WT20 > /run/setCut 0.01 mm
+G4WT9 > /run/physicsModified 
+G4WT20 > /run/physicsModified 
 
-============================================================================================
---> G4TaskRunManager::CreateAndStartWorkers() --> Creating 707 tasks with 707 events/task...
-============================================================================================
+========================================================================================
+--> G4TaskRunManager::CreateAndStartWorkers() --> Creating 5 tasks with 1 events/task...
+========================================================================================
 
-G4WT15 > ### Run 0 starts on worker thread 15.
-G4WT15 > --> Event 0 starts with initial seeds (13049039,61775110).
-G4WT10 > ### Run 0 starts on worker thread 10.
-G4WT16 > ### Run 0 starts on worker thread 16.
-G4WT18 > ### Run 0 starts on worker thread 18.
-G4WT25 > ### Run 0 starts on worker thread 25.
-G4WT22 > ### Run 0 starts on worker thread 22.
 G4WT4 > ### Run 0 starts on worker thread 4.
-G4WT17 > ### Run 0 starts on worker thread 17.
-G4WT8 > ### Run 0 starts on worker thread 8.
-G4WT21 > ### Run 0 starts on worker thread 21.
-G4WT7 > ### Run 0 starts on worker thread 7.
-G4WT20 > ### Run 0 starts on worker thread 20.
-G4WT27 > ### Run 0 starts on worker thread 27.
-G4WT3 > ### Run 0 starts on worker thread 3.
-G4WT24 > ### Run 0 starts on worker thread 24.
-G4WT29 > ### Run 0 starts on worker thread 29.
-G4WT28 > ### Run 0 starts on worker thread 28.
 G4WT31 > ### Run 0 starts on worker thread 31.
-G4WT30 > ### Run 0 starts on worker thread 30.
-G4WT9 > ### Run 0 starts on worker thread 9.
-G4WT1 > ### Run 0 starts on worker thread 1.
-G4WT0 > ### Run 0 starts on worker thread 0.
-G4WT19 > ### Run 0 starts on worker thread 19.
-G4WT2 > ### Run 0 starts on worker thread 2.
-G4WT5 > ### Run 0 starts on worker thread 5.
+G4WT15 > ### Run 0 starts on worker thread 15.
+G4WT4 > --> Event 0 starts with initial seeds (13049039,61775110).
 G4WT14 > ### Run 0 starts on worker thread 14.
-G4WT23 > ### Run 0 starts on worker thread 23.
-G4WT13 > ### Run 0 starts on worker thread 13.
-G4WT11 > ### Run 0 starts on worker thread 11.
-G4WT26 > ### Run 0 starts on worker thread 26.
-G4WT6 > ### Run 0 starts on worker thread 6.
-G4WT12 > ### Run 0 starts on worker thread 12.
-G4WT14 > --> Event 17000 starts with initial seeds (41945156,82522603).
-G4WT8 > --> Event 5000 starts with initial seeds (8383287,34842104).
-G4WT6 > --> Event 22000 starts with initial seeds (65123969,63355841).
-G4WT29 > --> Event 10000 starts with initial seeds (75288026,11217150).
-G4WT19 > --> Event 15000 starts with initial seeds (1198049,16385819).
-G4WT22 > --> Event 3000 starts with initial seeds (74171463,44032866).
-G4WT26 > --> Event 20000 starts with initial seeds (89862531,9432512).
-G4WT20 > --> Event 8000 starts with initial seeds (15511632,88960611).
-G4WT9 > --> Event 13000 starts with initial seeds (96495211,49873347).
-G4WT10 > --> Event 1000 starts with initial seeds (32766986,29233990).
-G4WT23 > --> Event 18000 starts with initial seeds (46908614,37422716).
-G4WT21 > --> Event 6000 starts with initial seeds (99382317,80379040).
-G4WT28 > --> Event 11000 starts with initial seeds (52982482,35497013).
-G4WT2 > --> Event 16000 starts with initial seeds (71729055,41174554).
-G4WT4 > --> Event 4000 starts with initial seeds (66846944,33828183).
-G4WT1 > --> Event 21000 starts with initial seeds (64997787,78326967).
-G4WT3 > --> Event 9000 starts with initial seeds (38426545,76991870).
-G4WT31 > --> Event 14000 starts with initial seeds (25782783,69800665).
-G4WT13 > --> Event 19000 starts with initial seeds (61315446,33983038).
-G4WT18 > --> Event 2000 starts with initial seeds (49764252,54850316).
-G4WT16 > --> Event 7000 starts with initial seeds (79437796,16414614).
-G4WT30 > --> Event 12000 starts with initial seeds (28159963,21736124).
-G4WT1 > --> Event 29000 starts with initial seeds (32282368,72745506).
-G4WT17 > --> Event 34000 starts with initial seeds (81207693,8205174).
-G4WT6 > --> Event 39000 starts with initial seeds (24218631,61246675).
-G4WT27 > --> Event 27000 starts with initial seeds (44317812,8495265).
-G4WT16 > --> Event 32000 starts with initial seeds (7113171,3750718).
-G4WT14 > --> Event 44000 starts with initial seeds (28308634,506882).
-G4WT3 > --> Event 37000 starts with initial seeds (40658054,62691959).
-G4WT8 > --> Event 25000 starts with initial seeds (20023584,97467003).
-G4WT20 > --> Event 30000 starts with initial seeds (20276562,23737985).
-G4WT4 > --> Event 42000 starts with initial seeds (45412686,18040767).
-G4WT23 > --> Event 35000 starts with initial seeds (57345097,51016473).
-G4WT12 > --> Event 23000 starts with initial seeds (18623892,70377609).
-G4WT28 > --> Event 28000 starts with initial seeds (1648343,2306812).
-G4WT22 > --> Event 40000 starts with initial seeds (62524855,6702582).
-G4WT24 > --> Event 33000 starts with initial seeds (25231609,36966735).
-G4WT26 > --> Event 45000 starts with initial seeds (63383326,97939443).
-G4WT18 > --> Event 26000 starts with initial seeds (25381233,81847954).
-G4WT9 > --> Event 38000 starts with initial seeds (9668686,30870346).
-G4WT30 > --> Event 43000 starts with initial seeds (29419955,18089655).
-G4WT2 > --> Event 31000 starts with initial seeds (93846007,47276434).
-G4WT13 > --> Event 24000 starts with initial seeds (63896454,41308185).
-G4WT10 > --> Event 36000 starts with initial seeds (57251541,10364126).
-G4WT31 > --> Event 46000 starts with initial seeds (86649297,65013625).
-G4WT10 > --> Event 58000 starts with initial seeds (28351659,14109468).
-G4WT7 > --> Event 41000 starts with initial seeds (2421923,18732814).
-G4WT1 > --> Event 51000 starts with initial seeds (81105132,28222489).
-G4WT14 > --> Event 63000 starts with initial seeds (23943109,1007494).
-G4WT30 > --> Event 56000 starts with initial seeds (73636079,1509630).
-G4WT13 > --> Event 49000 starts with initial seeds (56882058,44945828).
-G4WT15 > --> Event 61000 starts with initial seeds (59459193,43659592).
-G4WT27 > --> Event 54000 starts with initial seeds (95828309,90820777).
-G4WT7 > --> Event 66000 starts with initial seeds (3458435,5549803).
-G4WT17 > --> Event 59000 starts with initial seeds (13754195,78350618).
-G4WT16 > --> Event 47000 starts with initial seeds (66334631,90556772).
-G4WT12 > --> Event 52000 starts with initial seeds (52845971,38318972).
-G4WT19 > --> Event 64000 starts with initial seeds (52772677,63724186).
-G4WT3 > --> Event 57000 starts with initial seeds (85595307,85256870).
-G4WT23 > --> Event 50000 starts with initial seeds (43729855,44752241).
-G4WT25 > --> Event 62000 starts with initial seeds (81942943,39962494).
-G4WT20 > --> Event 55000 starts with initial seeds (88985383,20486228).
-G4WT21 > --> Event 48000 starts with initial seeds (79811077,53876875).
-G4WT0 > --> Event 60000 starts with initial seeds (55745160,63940167).
-G4WT26 > --> Event 67000 starts with initial seeds (75871053,76222143).
-G4WT2 > --> Event 65000 starts with initial seeds (15464483,67305090).
-G4WT18 > --> Event 70000 starts with initial seeds (81391369,96680815).
-G4WT29 > --> Event 53000 starts with initial seeds (39059964,47359050).
-G4WT11 > --> Event 75000 starts with initial seeds (58203970,27204942).
-G4WT4 > --> Event 87000 starts with initial seeds (71287041,19431013).
-G4WT21 > --> Event 68000 starts with initial seeds (85660224,1886311).
-G4WT7 > --> Event 80000 starts with initial seeds (7307034,97028274).
-G4WT13 > --> Event 73000 starts with initial seeds (9428356,18138459).
-G4WT3 > --> Event 85000 starts with initial seeds (1611582,72232730).
-G4WT28 > --> Event 78000 starts with initial seeds (75850291,37093476).
-G4WT26 > --> Event 90000 starts with initial seeds (95065175,60547109).
-G4WT31 > --> Event 71000 starts with initial seeds (48894761,72803003).
-G4WT6 > --> Event 83000 starts with initial seeds (48116384,90178397).
-G4WT23 > --> Event 76000 starts with initial seeds (24122820,89640052).
-G4WT5 > --> Event 69000 starts with initial seeds (61298629,11268349).
-G4WT14 > --> Event 88000 starts with initial seeds (44430273,27243439).
-G4WT19 > --> Event 81000 starts with initial seeds (62884943,86335323).
-G4WT25 > --> Event 86000 starts with initial seeds (30137920,18154069).
-G4WT16 > --> Event 74000 starts with initial seeds (33383180,22233723).
-G4WT10 > --> Event 79000 starts with initial seeds (44005171,5162044).
-G4WT8 > --> Event 72000 starts with initial seeds (13965540,39377130).
-G4WT15 > --> Event 84000 starts with initial seeds (80861602,60954169).
-G4WT2 > --> Event 77000 starts with initial seeds (87843737,53388005).
-G4WT30 > --> Event 82000 starts with initial seeds (19722548,90301458).
-G4WT9 > --> Event 89000 starts with initial seeds (49310863,87811886).
-G4WT7 > --> Event 99000 starts with initial seeds (81150265,53476536).
-G4WT5 > --> Event 92000 starts with initial seeds (63576925,2584405).
-G4WT14 > --> Event 111000 starts with initial seeds (22288276,59754292).
-G4WT13 > --> Event 104000 starts with initial seeds (77121257,25324714).
-G4WT11 > --> Event 97000 starts with initial seeds (63957324,4141344).
-G4WT9 > --> Event 109000 starts with initial seeds (97375275,97759637).
-G4WT6 > --> Event 102000 starts with initial seeds (4804262,75952568).
-G4WT28 > --> Event 95000 starts with initial seeds (39339431,79275340).
-G4WT10 > --> Event 107000 starts with initial seeds (87515572,25737593).
-G4WT27 > --> Event 100000 starts with initial seeds (2837762,17727089).
-G4WT20 > --> Event 93000 starts with initial seeds (84645751,87176195).
-G4WT22 > --> Event 112000 starts with initial seeds (81141763,23932373).
-G4WT25 > --> Event 105000 starts with initial seeds (59809170,39887263).
-G4WT0 > --> Event 98000 starts with initial seeds (78727692,64469748).
-G4WT18 > --> Event 91000 starts with initial seeds (40207660,77500272).
-G4WT4 > --> Event 110000 starts with initial seeds (39210219,9611240).
-G4WT19 > --> Event 103000 starts with initial seeds (55142521,27817610).
-G4WT1 > --> Event 96000 starts with initial seeds (31730319,45207186).
-G4WT17 > --> Event 108000 starts with initial seeds (38677987,90713541).
-G4WT2 > --> Event 101000 starts with initial seeds (16468069,11746143).
-G4WT8 > --> Event 94000 starts with initial seeds (74769012,11893691).
-G4WT26 > --> Event 113000 starts with initial seeds (3470246,41103872).
-G4WT16 > --> Event 106000 starts with initial seeds (21991299,11317883).
-G4WT7 > --> Event 116000 starts with initial seeds (5199802,51332822).
-G4WT16 > --> Event 128000 starts with initial seeds (31840263,69308005).
-G4WT27 > --> Event 121000 starts with initial seeds (66371386,58608810).
-G4WT8 > --> Event 114000 starts with initial seeds (37352795,42690708).
-G4WT3 > --> Event 133000 starts with initial seeds (16492340,56869850).
-G4WT23 > --> Event 126000 starts with initial seeds (19382352,81377956).
-G4WT0 > --> Event 119000 starts with initial seeds (93968878,38568392).
-G4WT14 > --> Event 131000 starts with initial seeds (86916823,36557672).
-G4WT30 > --> Event 124000 starts with initial seeds (19172516,49496857).
-G4WT11 > --> Event 117000 starts with initial seeds (94967492,12822994).
-G4WT13 > --> Event 129000 starts with initial seeds (81631157,85965248).
-G4WT31 > --> Event 122000 starts with initial seeds (87869988,74080696).
-G4WT6 > --> Event 115000 starts with initial seeds (95364340,3418147).
-G4WT22 > --> Event 134000 starts with initial seeds (87377835,48524244).
-G4WT15 > --> Event 127000 starts with initial seeds (10923628,12083480).
-G4WT20 > --> Event 120000 starts with initial seeds (35492806,54555468).
-G4WT17 > --> Event 132000 starts with initial seeds (65965327,26027611).
-G4WT12 > --> Event 125000 starts with initial seeds (61213231,95858872).
-G4WT21 > --> Event 118000 starts with initial seeds (9627747,89885440).
-G4WT25 > --> Event 130000 starts with initial seeds (2048483,22844184).
-G4WT2 > --> Event 123000 starts with initial seeds (46417558,22037557).
-G4WT1 > --> Event 140000 starts with initial seeds (75985573,11582768).
-G4WT26 > --> Event 135000 starts with initial seeds (6604898,38109986).
-G4WT2 > --> Event 145000 starts with initial seeds (31418664,57450590).
-G4WT31 > --> Event 138000 starts with initial seeds (94634847,79428355).
+G4WT30 > ### Run 0 starts on worker thread 30.
+G4WT15 > [thread 15] Thread-local run terminated.
+G4WT20 > [thread 20] Thread-local run terminated.
+G4WT28 > [thread 28] Thread-local run terminated.
+G4WT1 > [thread 1] Thread-local run terminated.
+G4WT10 > [thread 10] Thread-local run terminated.
+G4WT14 > [thread 14] Thread-local run terminated.
+G4WT8 > [thread 8] Thread-local run terminated.
+G4WT6 > [thread 6] Thread-local run terminated.
+G4WT6 > [thread 6] Run Summary
+G4WT22 > [thread 22] Thread-local run terminated.
+G4WT22 > [thread 22] Run Summary
+G4WT22 > [thread 22]   Number of events processed : 0
+G4WT0 > [thread 0] Thread-local run terminated.
+G4WT0 > [thread 0] Run Summary
+G4WT0 > [thread 0]   Number of events processed : 0
+G4WT27 > [thread 27] Thread-local run terminated.
+G4WT27 > [thread 27] Run Summary
+G4WT27 > [thread 27]   Number of events processed : 0
+G4WT20 > [thread 20] Run Summary
+G4WT17 > [thread 17] Thread-local run terminated.
+G4WT24 > [thread 24] Thread-local run terminated.
+G4WT26 > [thread 26] Thread-local run terminated.
+G4WT28 > [thread 28] Run Summary
+G4WT23 > [thread 23] Thread-local run terminated.
+G4WT30 > [thread 30] Thread-local run terminated.
+G4WT30 > [thread 30] Run Summary
+G4WT4 > [thread 4] Thread-local run terminated.
+G4WT4 > [thread 4] Run Summary
+G4WT4 > [thread 4]   Number of events processed : 1
+G4WT4 > [thread 4]   User=196.530000s Real=41.580233s Sys=0.200000s [Cpu=473.1%]
+G4WT31 > [thread 31] Thread-local run terminated.
+G4WT31 > [thread 31] Run Summary
+G4WT31 > [thread 31]   Number of events processed : 1
+G4WT3 > [thread 3] Thread-local run terminated.
+G4WT3 > [thread 3] Run Summary
+G4WT3 > [thread 3]   Number of events processed : 0
+G4WT3 > [thread 3]   User=199.180000s Real=1781567067.460306s Sys=0.260000s [Cpu=0.0%]
+G4WT18 > [thread 18] Thread-local run terminated.
+G4WT18 > [thread 18] Run Summary
+G4WT18 > [thread 18]   Number of events processed : 0
+G4WT14 > [thread 14] Run Summary
+G4WT14 > [thread 14]   Number of events processed : 1
+G4WT16 > [thread 16] Thread-local run terminated.
+G4WT16 > [thread 16] Run Summary
+G4WT16 > [thread 16]   Number of events processed : 0
+G4WT8 > [thread 8] Run Summary
+G4WT8 > [thread 8]   Number of events processed : 0
+G4WT19 > [thread 19] Thread-local run terminated.
+G4WT19 > [thread 19] Run Summary
+G4WT19 > [thread 19]   Number of events processed : 0
+G4WT13 > [thread 13] Thread-local run terminated.
+G4WT13 > [thread 13] Run Summary
+G4WT13 > [thread 13]   Number of events processed : 0
+G4WT29 > [thread 29] Thread-local run terminated.
+G4WT29 > [thread 29] Run Summary
+G4WT29 > [thread 29]   Number of events processed : 0
+G4WT15 > [thread 15] Run Summary
+G4WT6 > [thread 6]   Number of events processed : 0
+G4WT25 > [thread 25] Thread-local run terminated.
+G4WT6 > [thread 6]   User=199.180000s Real=1781567067.460193s Sys=0.260000s [Cpu=0.0%]
+G4WT25 > [thread 25] Run Summary
+G4WT25 > [thread 25]   Number of events processed : 0
+G4WT7 > [thread 7] Thread-local run terminated.
+G4WT27 > [thread 27]   User=199.180000s Real=1781567067.460126s Sys=0.260000s [Cpu=0.0%]
+G4WT20 > [thread 20]   Number of events processed : 0
+G4WT17 > [thread 17] Run Summary
+G4WT17 > [thread 17]   Number of events processed : 0
+G4WT24 > [thread 24] Run Summary
+G4WT24 > [thread 24]   Number of events processed : 0
+G4WT26 > [thread 26] Run Summary
+G4WT26 > [thread 26]   Number of events processed : 0
+G4WT28 > [thread 28]   Number of events processed : 0
+G4WT1 > [thread 1] Run Summary
+G4WT1 > [thread 1]   Number of events processed : 0
+G4WT28 > [thread 28]   User=199.180000s Real=1781567067.460248s Sys=0.260000s [Cpu=0.0%]
+G4WT30 > [thread 30]   Number of events processed : 1
+G4WT21 > [thread 21] Thread-local run terminated.
+G4WT30 > [thread 30]   User=196.520000s Real=41.578819s Sys=0.200000s [Cpu=473.1%]
+G4WT31 > [thread 31]   User=196.510000s Real=41.579496s Sys=0.200000s [Cpu=473.1%]
+G4WT2 > [thread 2] Thread-local run terminated.
+G4WT5 > [thread 5] Thread-local run terminated.
+G4WT2 > [thread 2] Run Summary
+G4WT18 > [thread 18]   User=199.180000s Real=1781567067.460341s Sys=0.260000s [Cpu=0.0%]
+G4WT5 > [thread 5] Run Summary
+G4WT5 > [thread 5]   Number of events processed : 0
+G4WT12 > [thread 12] Thread-local run terminated.
+G4WT12 > [thread 12] Run Summary
+G4WT12 > [thread 12]   Number of events processed : 0
+G4WT16 > [thread 16]   User=199.190000s Real=1781567067.460341s Sys=0.260000s [Cpu=0.0%]
+G4WT12 > [thread 12]   User=199.180000s Real=1781567067.460108s Sys=0.260000s [Cpu=0.0%]
+G4WT9 > [thread 9] Thread-local run terminated.
+G4WT19 > [thread 19]   User=199.190000s Real=1781567067.460428s Sys=0.260000s [Cpu=0.0%]
+G4WT13 > [thread 13]   User=199.190000s Real=1781567067.460431s Sys=0.260000s [Cpu=0.0%]
+G4WT11 > [thread 11] Thread-local run terminated.
+G4WT11 > [thread 11] Run Summary
+G4WT11 > [thread 11]   Number of events processed : 0
+G4WT29 > [thread 29]   User=199.190000s Real=1781567067.460566s Sys=0.260000s [Cpu=0.0%]
+G4WT22 > [thread 22]   User=199.190000s Real=1781567067.460458s Sys=0.260000s [Cpu=0.0%]
+G4WT0 > [thread 0]   User=199.180000s Real=1781567067.460214s Sys=0.260000s [Cpu=0.0%]
+G4WT25 > [thread 25]   User=199.180000s Real=1781567067.460253s Sys=0.260000s [Cpu=0.0%]
+G4WT7 > [thread 7] Run Summary
+G4WT7 > [thread 7]   Number of events processed : 0
+G4WT7 > [thread 7]   User=199.180000s Real=1781567067.460233s Sys=0.260000s [Cpu=0.0%]
+G4WT17 > [thread 17]   User=199.180000s Real=1781567067.460287s Sys=0.260000s [Cpu=0.0%]
+G4WT24 > [thread 24]   User=199.190000s Real=1781567067.460321s Sys=0.260000s [Cpu=0.0%]
+G4WT26 > [thread 26]   User=199.180000s Real=1781567067.460304s Sys=0.260000s [Cpu=0.0%]
+G4WT1 > [thread 1]   User=199.190000s Real=1781567067.460345s Sys=0.260000s [Cpu=0.0%]
+G4WT23 > [thread 23] Run Summary
+G4WT23 > [thread 23]   Number of events processed : 0
+G4WT21 > [thread 21] Run Summary
+G4WT23 > [thread 23]   User=199.180000s Real=1781567067.460118s Sys=0.260000s [Cpu=0.0%]
+G4WT2 > [thread 2]   Number of events processed : 0
+G4WT2 > [thread 2]   User=199.180000s Real=1781567067.460292s Sys=0.260000s [Cpu=0.0%]
+G4WT5 > [thread 5]   User=199.180000s Real=1781567067.460346s Sys=0.260000s [Cpu=0.0%]
+G4WT8 > [thread 8]   User=199.190000s Real=1781567067.460569s Sys=0.260000s [Cpu=0.0%]
+G4WT9 > [thread 9] Run Summary
+G4WT9 > [thread 9]   Number of events processed : 0
+G4WT15 > [thread 15]   Number of events processed : 1
+G4WT15 > [thread 15]   User=196.510000s Real=41.579436s Sys=0.200000s [Cpu=473.1%]
+G4WT20 > [thread 20]   User=199.180000s Real=1781567067.460185s Sys=0.260000s [Cpu=0.0%]
+G4WT10 > [thread 10] Run Summary
+G4WT10 > [thread 10]   Number of events processed : 0
+G4WT10 > [thread 10]   User=199.180000s Real=1781567067.460197s Sys=0.260000s [Cpu=0.0%]
+G4WT14 > [thread 14]   User=196.510000s Real=41.578810s Sys=0.200000s [Cpu=473.1%]
+G4WT9 > [thread 9]   User=199.180000s Real=1781567067.460359s Sys=0.260000s [Cpu=0.0%]
+G4WT11 > [thread 11]   User=199.190000s Real=1781567067.460458s Sys=0.260000s [Cpu=0.0%]
+G4WT21 > [thread 21]   Number of events processed : 0
+G4WT21 > [thread 21]   User=199.190000s Real=1781567067.460458s Sys=0.260000s [Cpu=0.0%]
+ Run terminated.
+Run Summary
+  Number of events processed : 5
+  User=197.140000s Real=41.634547s Sys=0.230000s [Cpu=474.1%]
+Graphics systems deleted.
+Visualization Manager deleting...
+G4WT1 > Destroying WorkerRunManager (0x7f37a802ee10)
+G4WT1 > G4 kernel has come to Quit state.
+G4WT1 > UserDetectorConstruction deleted 0
+G4WT1 > UserPhysicsList deleted 0
+G4WT1 > UserActionInitialization deleted 0
+G4WT1 > UserWorkerInitialization deleted 0
+G4WT1 > UserWorkerThreadInitialization deleted 0
+G4WT1 > UserRunAction deleted.
+G4WT1 > UserPrimaryGenerator deleted.
+G4WT1 > RunManager is deleting RunManagerKernel.
+G4WT12 > Destroying WorkerRunManager (0x7f378002ee40)
+G4WT12 > G4 kernel has come to Quit state.
+G4WT1 > G4SDManager deleted.
+G4WT12 > UserDetectorConstruction deleted 0
+G4WT12 > UserPhysicsList deleted 0
+G4WT12 > UserActionInitialization deleted 0
+G4WT12 > UserWorkerInitialization deleted 0
+G4WT12 > UserWorkerThreadInitialization deleted 0
+G4WT12 > UserRunAction deleted.
+G4WT12 > UserPrimaryGenerator deleted.
+G4WT12 > RunManager is deleting RunManagerKernel.
+G4WT12 > G4SDManager deleted.
+G4WT17 > Destroying WorkerRunManager (0x7f376802ee40)
+G4WT17 > G4 kernel has come to Quit state.
+G4WT1 > EventManager deleted.
+G4WT17 > UserDetectorConstruction deleted 0
+G4WT17 > UserPhysicsList deleted 0
+G4WT17 > UserActionInitialization deleted 0
+G4WT1 > Units table cleared.
+G4WT12 > EventManager deleted.
+G4WT17 > UserWorkerInitialization deleted 0
+G4WT12 > Units table cleared.
+G4WT17 > UserWorkerThreadInitialization deleted 0
+G4WT17 > UserRunAction deleted.
+G4WT17 > UserPrimaryGenerator deleted.
+G4WT17 > RunManager is deleting RunManagerKernel.
+G4WT17 > G4SDManager deleted.
+G4WT20 > Destroying WorkerRunManager (0x7f374402ee40)
+G4WT1 > TransportationManager deleted.
+G4WT20 > G4 kernel has come to Quit state.
+G4WT1 > Total navigation history collections cleaned: 2
+G4WT12 > TransportationManager deleted.
+G4WT12 > Total navigation history collections cleaned: 2
+G4WT1 > ================== Deleting memory pools ===================
+G4WT20 > UserDetectorConstruction deleted 0
+G4WT1 > Pool ID '20G4NavigationLevelRep', size : 0.00288 MB
+G4WT17 > EventManager deleted.
+G4WT20 > UserPhysicsList deleted 0
+G4WT17 > Units table cleared.
+G4WT1 > Pool ID '24G4ReferenceCountedHandleIvE', size : 0.000961 MB
+G4WT20 > UserActionInitialization deleted 0
+G4WT1 > Pool ID '15G4CountedObjectIvE', size : 0.000961 MB
+G4WT20 > UserWorkerInitialization deleted 0
+G4WT20 > UserWorkerThreadInitialization deleted 0
+G4WT17 > TransportationManager deleted.
+G4WT17 > Total navigation history collections cleaned: 2
+G4WT20 > UserRunAction deleted.
+G4WT1 > Number of memory pools allocated: 3; of which, static: 0
+G4WT20 > UserPrimaryGenerator deleted.
+G4WT20 > RunManager is deleting RunManagerKernel.
+G4WT17 > ================== Deleting memory pools ===================
+G4WT1 > Dynamic pools deleted: 3 / Total memory freed: 0.0048 MB
+G4WT20 > G4SDManager deleted.
+G4WT12 > ================== Deleting memory pools ===================
+G4WT12 > Pool ID '20G4NavigationLevelRep', size : 0.00288 MB
+G4WT29 > Destroying WorkerRunManager (0x7f373002ee40)
+G4WT29 > G4 kernel has come to Quit state.
+G4WT1 > ============================================================
+G4WT12 > Pool ID '24G4ReferenceCountedHandleIvE', size : 0.000961 MB
+G4WT12 > Pool ID '15G4CountedObjectIvE', size : 0.000961 MB
+G4WT29 > UserDetectorConstruction deleted 0
+G4WT20 > EventManager deleted.
+G4WT12 > Number of memory pools allocated: 3; of which, static: 0
+G4WT20 > Units table cleared.
+G4WT17 > Pool ID '20G4NavigationLevelRep', size : 0.00288 MB
+G4WT29 > UserPhysicsList deleted 0
+G4WT12 > Dynamic pools deleted: 3 / Total memory freed: 0.0048 MB
+G4WT12 > ============================================================
+G4WT12 > G4Allocator objects are deleted.
+G4WT17 > Pool ID '24G4ReferenceCountedHandleIvE', size : 0.000961 MB
+G4WT27 > Destroying WorkerRunManager (0x7f373402ee40)
+G4WT27 > G4 kernel has come to Quit state.
+G4WT29 > UserActionInitialization deleted 0
+G4WT20 > TransportationManager deleted.
+G4WT1 > G4Allocator objects are deleted.
+G4WT1 > Thread-local UImanager is to be deleted.
+G4WT1 > There should not be any thread-local G4cout/G4cerr hereafter.
+G4WT29 > UserWorkerInitialization deleted 0
+G4WT20 > Total navigation history collections cleaned: 2
+G4WT27 > UserDetectorConstruction deleted 0
+G4WT27 > UserPhysicsList deleted 0
+G4WT27 > UserActionInitialization deleted 0
+G4WT12 > Thread-local UImanager is to be deleted.
+G4WT12 > There should not be any thread-local G4cout/G4cerr hereafter.
+G4WT20 > ================== Deleting memory pools ===================
+G4WT17 > Pool ID '15G4CountedObjectIvE', size : 0.000961 MB
+G4WT17 > Pool ID '15G4CountedObjectIvE', size : 0.000961 MB
+G4WT17 > Number of memory pools allocated: 3; of which, static: 0
+G4WT17 > Dynamic pools deleted: 3 / Total memory freed: 0.0048 MB
+G4WT17 > ============================================================
+G4WT17 > ============================================================
+UImanager deleted.
+G4WT17 > G4Allocator objects are deleted.
+G4WT17 > G4Allocator objects are deleted.
+StateManager deleted.
+RunManagerKernel is deleted. Good bye :)
+al UImanager is to be deleted.
+RunManagerKernel isStateManager deleted.
+not be any thread-lRunManager is deleted.
+ot be any thread-local G4cout/G4cerr hereafter.
+RunManager is deleted.G4WT27 > UserWorkerInitG4WT27 > UserWorkerInitialization deleted 0
+G4WT27 > UserWorkerInitialization deleted 0
+RunManagerKernel is deleted. Good bye :)
+RunManager is deleted.
+adInitialization deleted 0
+RunManager is deleted.
+G4WT27 > UserRunAction deleted.
+G4WT20 > Pool ID '20G4NavigationLevelRep', size : 0.00288 MB
+G4WT20 > Pool ID '20G4NavigationLevelRep', size : 0.00288 MB
+G4WT29 > UserWorkerThreadInitialization deleted 0
+UImanager deleted.
+StateManager deleted.
+RunManagerKernel is deleted. Good bye :)
+ion deleted.
+RunManagerKernel is deleted. Good bye :)
+RunManager is deleted.
+eferenceCountedHandleIvE', size : 0.000961 MB
+RunManager is deleted.
+G4WT27 > UserPrimaryGenerator deleted.
+G4WT29 > UserPrimaryGenerator deleted.
+G4WT20 > Pool ID '15G4CountedObjectIvE', size : 0.000961 MB
+G4WT27 > RunManager is deleting RunManagerKernel.
+G4WT25 > Destroying WorkerRunManager (0x7f373c02ee40)
+G4WT25 > G4 kernel has come to Quit state.
+G4WT27 > G4SDManager deleted.
+G4WT29 > RunManager is deleting RunManagerKernel.
+G4WT20 > Number of memory pools allocated: 3; of which, static: 0
+G4WT25 > UserDetectorConstruction deleted 0
+G4WT25 > UserPhysicsList deleted 0
+G4WT4 > Destroying WorkerRunManager (0x7f37a402edd0)
+G4WT4 > G4 kernel has come to Quit state.
+G4WT25 > UserActionInitialization deleted 0
+G4WT25 > UserWorkerInitialization deleted 0
+G4WT25 > UserWorkerThreadInitialization deleted 0
+G4WT4 > Deleting G4Run (id:0) 
+G4WT27 > EventManager deleted.
+G4WT20 > Dynamic pools deleted: 3 / Total memory freed: 0.0048 MB
+G4WT27 > Units table cleared.
+G4WT29 > G4SDManager deleted.
+G4WT4 > UserDetectorConstruction deleted 0
+G4WT25 > UserRunAction deleted.
+G4WT20 > ============================================================
+G4WT20 > G4Allocator objects are deleted.
+G4WT20 > Thread-local UImanager is to be deleted.
+G4WT20 > There should not be any thread-local G4cout/G4cerr hereafter.
+G4WT4 > UserPhysicsList deleted 0
+G4WT4 > UserActionInitialization deleted 0
+G4WT27 > TransportationManager deleted.
+G4WT3 > Destroying WorkerRunManager (0x7f37a002ee40)
+G4WT3 > G4 kernel has come to Quit state.
+G4WT29 > EventManager deleted.
+G4WT29 > EventManager deleted.
+UImanager deleted.
+G4WT27 > Total navigation history collections cleaned: 2
+G4WT27 > Total navigation history collections cleaned: 2
+StateManager deleted.
+RunManagerKernel is deleted. Good bye :)
+RunManager is deleted.
+eted. Good bye :)
+G4WT4 > UserWorkerInitialization deleted 0
+RunManager is deleted.
+G4WT4 > UserWorkerThreadInitialization deleted 0
+G4WT4 > UserRunAction deleted.
+G4WT3 > UserDetectorConstruction deleted 0
+G4WT4 > UserPrimaryGenerator deleted.
+G4WT4 > RunManager is deleting RunManagerKernel.
+G4WT27 > ================== Deleting memory pools ===================
+G4WT3 > UserPhysicsList deleted 0
+G4WT3 > UserActionInitialization deleted 0
+G4WT29 > Units table cleared.
+G4WT25 > UserPrimaryGenerator deleted.
+G4WT25 > RunManager is deleting RunManagerKernel.
+G4WT3 > UserWorkerInitialization deleted 0
+G4WT3 > UserWorkerThreadInitialization deleted 0
+G4WT3 > UserRunAction deleted.
+G4WT29 > TransportationManager deleted.
+G4WT4 > G4SDManager deleted.
+G4WT3 > UserPrimaryGenerator deleted.
+G4WT3 > RunManager is deleting RunManagerKernel.
+G4WT29 > Total navigation history collections cleaned: 2
+G4WT27 > Pool ID '20G4NavigationLevelRep', size : 0.00288 MB
+G4WT3 > G4SDManager deleted.
+G4WT27 > Pool ID '24G4ReferenceCountedHandleIvE', size : 0.000961 MB
+G4WT25 > G4SDManager deleted.
+G4WT16 > Destroying WorkerRunManager (0x7f375c02ee40)
+G4WT16 > G4 kernel has come to Quit state.
+G4WT27 > Pool ID '15G4CountedObjectIvE', size : 0.000961 MB
+G4WT27 > Number of memory pools allocated: 3; of which, static: 0
+G4WT27 > Dynamic pools deleted: 3 / Total memory freed: 0.0048 MB
+G4WT27 > ============================================================
+G4WT27 > G4Allocator objects are deleted.
+G4WT16 > UserDetectorConstruction deleted 0
+G4WT10 > Destroying WorkerRunManager (0x7f378802ee40)
+G4WT10 > G4 kernel has come to Quit state.
+G4WT27 > Thread-local UImanager is to be deleted.
+G4WT27 > There should not be any thread-local G4cout/G4cerr hereafter.
+G4WT29 > ================== Deleting memory pools ===================
+G4WT3 > EventManager deleted.
+G4WT16 > UserPhysicsList deleted 0
+G4WT4 > EventManager deleted.
+G4WT4 > EventManager deleted.
+G4WT29 > Pool ID '20G4NavigationLevelRep', size : 0.00288 MB
+G4WT29 > Pool ID '20G4NavigationLevelRep', size : 0.00288 MB
+UImanager deleted.
+StateManager deleted.
+RunManagerKernel is deleted. Good bye :)
+ cleared.
+RunManagerKernel is deleted. Good bye :)
+RunManager is deleted.
+RunManager is deleted.
+G4WT16 > UserActionInitialization deleted 0
+G4WT16 > UserWorkerInitialization deleted 0
+G4WT10 > UserDetectorConstruction deleted 0
+G4WT4 > Units table cleared.
+G4WT29 > Pool ID '24G4ReferenceCountedHandleIvE', size : 0.000961 MB
+G4WT16 > UserWorkerThreadInitialization deleted 0
+G4WT16 > UserRunAction deleted.
+G4WT25 > EventManager deleted.
+G4WT3 > TransportationManager deleted.
+G4WT16 > UserPrimaryGenerator deleted.
+G4WT10 > UserPhysicsList deleted 0
+G4WT29 > Pool ID '15G4CountedObjectIvE', size : 0.000961 MB
+G4WT26 > Destroying WorkerRunManager (0x7f373802ee40)
+G4WT26 > G4 kernel has come to Quit state.
+G4WT3 > Total navigation history collections cleaned: 2
+G4WT4 > TransportationManager deleted.
+G4WT26 > UserDetectorConstruction deleted 0
+G4WT26 > UserPhysicsList deleted 0
+G4WT26 > UserActionInitialization deleted 0
+G4WT26 > UserWorkerInitialization deleted 0
+G4WT26 > UserWorkerThreadInitialization deleted 0
+G4WT4 > Total navigation history collections cleaned: 14
+G4WT16 > RunManager is deleting RunManagerKernel.
+G4WT4 > ================== Deleting memory pools ===================
+G4WT10 > UserActionInitialization deleted 0
+G4WT10 > UserWorkerInitialization deleted 0
+G4WT25 > Units table cleared.
+G4WT3 > ================== Deleting memory pools ===================
+G4WT26 > UserRunAction deleted.
+G4WT29 > Number of memory pools allocated: 3; of which, static: 0
+G4WT4 > Pool ID '20G4NavigationLevelRep', size : 0.0192 MB
+G4WT26 > UserPrimaryGenerator deleted.
+G4WT4 > Pool ID '24G4ReferenceCountedHandleIvE', size : 0.000961 MB
+G4WT4 > Pool ID '7G4Event', size : 0.000961 MB
+G4WT29 > Dynamic pools deleted: 3 / Total memory freed: 0.0048 MB
+G4WT4 > Pool ID '15G4PrimaryVertex', size : 0.000961 MB
+G4WT4 > Pool ID '17G4PrimaryParticle', size : 0.000961 MB
+G4WT4 > Pool ID '15G4HCofThisEvent', size : 0.000961 MB
+G4WT3 > Pool ID '20G4NavigationLevelRep', size : 0.00288 MB
+G4WT10 > UserWorkerThreadInitialization deleted 0
+G4WT10 > UserRunAction deleted.
+G4WT29 > ============================================================
+G4WT26 > RunManager is deleting RunManagerKernel.
+G4WT4 > Pool ID '16G4HitsCollection', size : 0.000961 MB
+G4WT3 > Pool ID '24G4ReferenceCountedHandleIvE', size : 0.000961 MB
+G4WT25 > TransportationManager deleted.
+G4WT26 > G4SDManager deleted.
+G4WT29 > G4Allocator objects are deleted.
+G4WT10 > UserPrimaryGenerator deleted.
+G4WT4 > Pool ID '17G4DynamicParticle', size : 10.9 MB
+G4WT3 > Pool ID '15G4CountedObjectIvE', size : 0.000961 MB
+G4WT25 > Total navigation history collections cleaned: 2
+G4WT25 > ================== Deleting memory pools ===================
+G4WT29 > Thread-local UImanager is to be deleted.
+G4WT10 > RunManager is deleting RunManagerKernel.
+G4WT26 > EventManager deleted.
+G4WT3 > Number of memory pools allocated: 3; of which, static: 0
+G4WT3 > Dynamic pools deleted: 3 / Total memory freed: 0.0048 MB
+G4WT25 > Pool ID '20G4NavigationLevelRep', size : 0.00288 MB
+G4WT29 > There should not be any thread-local G4cout/G4cerr hereafter.
+G4WT22 > Destroying WorkerRunManager (0x7f374c02ee40)
+G4WT22 > Destroying WorkerRunManager (0x7f374c02ee40)
+G4WT10 > G4SDManager deleted.
+G4WT10 > G4SDManager deleted.
+UImanager deleted.
+StateManager deleted.
+ come to Quit state.
+StateManager deleted.
+RunManagerKernel is deleted. Good bye :)
+RunManager is deleted.
+eted. Good bye :)
+G4WT26 > Units table cleared.
+RunManager is deleted.
+G4WT3 > ============================================================
+G4WT25 > Pool ID '24G4ReferenceCountedHandleIvE', size : 0.000961 MB
+G4WT16 > G4SDManager deleted.
+G4WT10 > EventManager deleted.
+G4WT25 > Pool ID '15G4CountedObjectIvE', size : 0.000961 MB
+G4WT10 > Units table cleared.
+G4WT26 > TransportationManager deleted.
+G4WT26 > Total navigation history collections cleaned: 2
+G4WT25 > Number of memory pools allocated: 3; of which, static: 0
+G4WT10 > TransportationManager deleted.
+G4WT10 > Total navigation history collections cleaned: 2
+G4WT3 > G4Allocator objects are deleted.
+G4WT25 > Dynamic pools deleted: 3 / Total memory freed: 0.0048 MB
+G4WT16 > EventManager deleted.
+G4WT10 > ================== Deleting memory pools ===================
+G4WT16 > Units table cleared.
+G4WT3 > Thread-local UImanager is to be deleted.
+G4WT3 > There should not be any thread-local G4cout/G4cerr hereafter.
+G4WT22 > UserDetectorConstruction deleted 0
+G4WT26 > ================== Deleting memory pools ===================
+G4WT16 > TransportationManager deleted.
+G4WT25 > ============================================================
+G4WT22 > UserPhysicsList deleted 0
+G4WT10 > Pool ID '20G4NavigationLevelRep', size : 0.00288 MB
+G4WT26 > Pool ID '20G4NavigationLevelRep', size : 0.00288 MB
+G4WT26 > Pool ID '20G4NavigationLevelRep', size : 0.00288 MB
+G4WT16 > Total navigation history collections cleaned: 2
+UImanager deleted.
+G4WT25 > G4Allocator objects are deleted.
+StateManager deleted.
+RunManagerKernel is deleted. Good bye :)
+RunManager is deleted.
+RunManager is deleted.
+G4WT25 > Thread-local UImanager is to be deleted.
+G4WT25 > There should not be any thread-local G4cout/G4cerr hereafter.
+G4WT10 > Pool ID '24G4ReferenceCountedHandleIvE', size : 0.000961 MB
+G4WT26 > Pool ID '24G4ReferenceCountedHandleIvE', size : 0.000961 MB
+G4WT16 > ================== Deleting memory pools ===================
+G4WT22 > UserActionInitialization deleted 0
+G4WT10 > Pool ID '15G4CountedObjectIvE', size : 0.000961 MB
+G4WT10 > Number of memory pools allocated: 3; of which, static: 0
+G4WT16 > Pool ID '20G4NavigationLevelRep', size : 0.00288 MB
+G4WT22 > UserWorkerInitialization deleted 0
+G4WT22 > UserWorkerInitialization deleted 0
+UImanager deleted.
+ WorkerRunManager (0x7f372402ee40)
+UImanager deleted.
+StateManager deleted.
+ come to Quit state.
+StateManager deleted.
+RunManagerKernel is deleted. GooRunManagerKernel is deleted. Good bye :)
+RunManager is deleted.
+ountedObjectIvE', size : 0.000961 MB
+RunManager is deleted.
+G4WT26 > Number of memory pools allocated: 3; of which, static: 0
+G4WT10 > Dynamic pools deleted: 3 / Total memory freed: 0.0048 MB
+G4WT10 > ============================================================
+G4WT16 > Pool ID '24G4ReferenceCountedHandleIvE', size : 0.000961 MB
+G4WT22 > UserWorkerThreadInitialization deleted 0
+G4WT26 > Dynamic pools deleted: 3 / Total memory freed: 0.0048 MB
+G4WT8 > Destroying WorkerRunManager (0x7f379002eec0)
+G4WT8 > G4 kernel has come to Quit state.
+G4WT30 > UserDetectorConstruction deleted 0
+G4WT30 > UserPhysicsList deleted 0
+G4WT30 > UserActionInitialization deleted 0
+G4WT22 > UserRunAction deleted.
+G4WT10 > G4Allocator objects are deleted.
+G4WT10 > Thread-local UImanager is to be deleted.
+G4WT10 > There should not be any thread-local G4cout/G4cerr hereafter.
+G4WT16 > Pool ID '15G4CountedObjectIvE', size : 0.000961 MB
+G4WT22 > UserPrimaryGenerator deleted.
+G4WT8 > UserDetectorConstruction deleted 0
+G4WT30 > UserWorkerInitialization deleted 0
+G4WT30 > UserWorkerThreadInitialization deleted 0
+G4WT30 > UserWorkerThreadInitialization deleted 0
+G4WT30 > UserRunAction deleted.
+G4WT30 > UserRunAction deleted.
+UImanager deleted.
+StateManager deleted.
+StateManager deleted.
+G4WT22 > RunManager is deletRunManagerKernel is deleted. Good bye :)
+RunManager is deleted.
+4WT22 > RunManager is deletRunManager is deleted.
+G4WT30 > UserPrimaryGenerator deleted.
+G4WT30 > RunManager is deleting RunManagerKernel.
+G4WT4 > Pool ID '7G4Track', size : 21.8 MB
+G4WT16 > Number of memory pools allocated: 3; of which, static: 0
+G4WT16 > Dynamic pools deleted: 3 / Total memory freed: 0.0048 MB
+G4WT30 > G4SDManager deleted.
+G4WT23 > Destroying WorkerRunManager (0x7f374802ee40)
+G4WT23 > G4 kernel has come to Quit state.
+G4WT8 > UserPhysicsList deleted 0
+G4WT16 > ============================================================
+G4WT26 > ============================================================
+G4WT23 > UserDetectorConstruction deleted 0
+G4WT23 > UserPhysicsList deleted 0
+G4WT23 > UserActionInitialization deleted 0
+G4WT26 > G4Allocator objects are deleted.
+G4WT26 > Thread-local UImanager is to be deleted.
+G4WT22 > G4SDManager deleted.
+G4WT16 > G4Allocator objects are deleted.
+G4WT16 > Thread-local UImanager is to be deleted.
+G4WT16 > There should not be any thread-local G4cout/G4cerr hereafter.
+G4WT8 > UserActionInitialization deleted 0
+G4WT8 > UserWorkerInitialization deleted 0
+G4WT8 > UserWorkerThreadInitialization deleted 0
+G4WT23 > UserWorkerInitialization deleted 0
+G4WT26 > There should not be any thread-local G4cout/G4cerr hereafter.
+G4WT8 > UserRunAction deleted.
+G4WT23 > UserWorkerThreadInitialization deleted 0
+G4WT23 > UserRunAction deleted.
+G4WT8 > UserPrimaryGenerator deleted.
+G4WT8 > RunManager is deleting RunManagerKernel.
+G4WT8 > RunManager is deleting RunManagerKernel.
+UImanager deleted.
+StateManager deleteStateManager deleted.
+T23 > UserPrimaryGenerator deleted.
+G4WT23 > RunManager isRunManagerKernel is deRunManagerKernel is deleted. Good bye :)
+rKernel.
+RunManagerKernel is deleted. Good bye :)
+RunManager is deleted.
+eleted.
+od bye :)
+RunManager is deleted.
+eleted.
+RunManager is deleted.
+G4WT30 > EventManager dG4WT30 > EventManager deleted.
+G4WT22 > Units table cleared.
+G4WT23 > G4SDManager deleted.
+G4WT8 > G4SDManager deleted.
+G4WT30 > Units table cleared.
+G4WT22 > TransportationManager deleted.
+G4WT23 > EventManager deleted.
+G4WT8 > EventManager deleted.
+G4WT23 > Units table cleared.
+G4WT22 > Total navigation history collections cleaned: 2
+G4WT8 > Units table cleared.
+G4WT22 > ================== Deleting memory pools ===================
+G4WT30 > TransportationManager deleted.
+G4WT8 > TransportationManager deleted.
+G4WT30 > Total navigation history collections cleaned: 15
+G4WT22 > Pool ID '20G4NavigationLevelRep', size : 0.00288 MB
+G4WT23 > TransportationManager deleted.
+G4WT22 > Pool ID '24G4ReferenceCountedHandleIvE', size : 0.000961 MB
+G4WT30 > ================== Deleting memory pools ===================
+G4WT8 > Total navigation history collections cleaned: 2
+G4WT23 > Total navigation history collections cleaned: 2
+G4WT23 > ================== Deleting memory pools ===================
+G4WT30 > Pool ID '20G4NavigationLevelRep', size : 0.0211 MB
+G4WT8 > ================== Deleting memory pools ===================
+G4WT22 > Pool ID '15G4CountedObjectIvE', size : 0.000961 MB
+G4WT23 > Pool ID '20G4NavigationLevelRep', size : 0.00288 MB
+G4WT30 > Pool ID '24G4ReferenceCountedHandleIvE', size : 0.000961 MB
+G4WT8 > Pool ID '20G4NavigationLevelRep', size : 0.00288 MB
+G4WT22 > Number of memory pools allocated: 3; of which, static: 0
+G4WT23 > Pool ID '24G4ReferenceCountedHandleIvE', size : 0.000961 MB
+G4WT30 > Pool ID '7G4Event', size : 0.000961 MB
+G4WT8 > Pool ID '24G4ReferenceCountedHandleIvE', size : 0.000961 MB
+G4WT22 > Dynamic pools deleted: 3 / Total memory freed: 0.0048 MB
+G4WT22 > ============================================================
+G4WT30 > Pool ID '15G4PrimaryVertex', size : 0.000961 MB
+G4WT8 > Pool ID '15G4CountedObjectIvE', size : 0.000961 MB
+G4WT23 > Pool ID '15G4CountedObjectIvE', size : 0.000961 MB
+G4WT23 > Number of memory pools allocated: 3; of which, static: 0
+G4WT23 > Dynamic pools deleted: 3 / Total memory freed: 0.0048 MB
+G4WT19 > Destroying WorkerRunManager (0x7f376402ef40)
+G4WT19 > G4 kernel has come to Quit state.
+G4WT22 > G4Allocator objects are deleted.
+G4WT19 > UserDetectorConstruction deleted 0
+G4WT22 > Thread-local UImanager is to be deleted.
+G4WT8 > Number of memory pools allocated: 3; of which, static: 0
+G4WT2 > Destroying WorkerRunManager (0x7f37ac02ee20)
+G4WT2 > G4 kernel has come to Quit state.
+G4WT19 > UserPhysicsList deleted 0
+G4WT30 > Pool ID '17G4PrimaryParticle', size : 0.000961 MB
+G4WT2 > UserDetectorConstruction deleted 0
+G4WT2 > UserPhysicsList deleted 0
+G4WT23 > ============================================================
+G4WT23 > G4Allocator objects are deleted.
+G4WT23 > Thread-local UImanager is to be deleted.
+G4WT23 > There should not be any thread-local G4cout/G4cerr hereafter.
+G4WT8 > Dynamic pools deleted: 3 / Total memory freed: 0.0048 MB
+G4WT8 > ============================================================
+G4WT19 > UserActionInitialization deleted 0
+G4WT30 > Pool ID '15G4HCofThisEvent', size : 0.000961 MB
+G4WT22 > There should not be any thread-local G4cout/G4cerr hereafter.
+G4WT22 > There should not be any thread-local G4cout/G4cerr hereafter.
+UImanager deleted.
+StateManager deleted.
+RunManagerKernel is deleted. Good bye :)
+nitialization deleted 0
+RunManagerKernel is deleted. Good bye :)
+RunManager is deleted.
+alization deleted 0
+RunManager is deleted.
+G4WT2 > UserWorkerThreadInitialization deleted 0
+G4WT2 > UserRunAction deleted.
+G4WT8 > G4Allocator objects are deleted.
+G4WT2 > UserPrimaryGenerator deleted.
+G4WT2 > RunManager is deleting RunManagerKernel.
+G4WT8 > Thread-local UImanager is to be deleted.
+G4WT19 > UserWorkerInitialization deleted 0
+G4WT30 > Pool ID '16G4HitsCollection', size : 0.000961 MB
+G4WT30 > Pool ID '16G4HitsCollection', size : 0.000961 MB
+G4WT8 > There should not be any thread-local G4cout/G4cerr hereafter.
+UImanager deleted.
+UImanager deleted.
+G4WT2 > G4SDManager deleted.
+StateManager deleted.
+RunManagerKernel is deleted. Good bye :)
+eleted 0
+RunManagerKernel is deleted. Good bye :)
+G4WT30 > Pool ID '17G4DynamicParticle', size : 12.2 MB
+RunManager is deleted.
+G4WT19 > UserRunAction deleted.
+G4WT2 > EventManager deleted.
+G4WT19 > UserPrimaryGenerator deleted.
+G4WT2 > Units table cleared.
+G4WT19 > RunManager is deleting RunManagerKernel.
+G4WT2 > TransportationManager deleted.
+G4WT2 > TransportationManager deleted.
+G4WT19 > G4SDManager deleted.
+UImanager deleted.
+StateManager deleted.
+RunManagerKernel is deleted. Good bye :)
+ation history collections cleaned: 2
+RunManagerKernel is deleted. Good bye :)
+RunManager is deleted.
+=== Deleting memory pools ===================
+RunManager is deleted.
+G4WT2 > Pool ID '20G4NavigationLevelRep', size : 0.00288 MB
+G4WT2 > Pool ID '24G4ReferenceCountedHandleIvE', size : 0.000961 MB
+G4WT2 > Pool ID '15G4CountedObjectIvE', size : 0.000961 MB
+G4WT2 > Number of memory pools allocated: 3; of which, static: 0
+G4WT2 > Dynamic pools deleted: 3 / Total memory freed: 0.0048 MB
+G4WT2 > ============================================================
+G4WT2 > G4Allocator objects are deleted.
+G4WT2 > Thread-local UImanager is to be deleted.
+G4WT2 > There should not be any thread-local G4cout/G4cerr hereafter.
+G4WT19 > EventManager deleted.
+G4WT19 > EventManager deleted.
+UImanager deleted.
+StateManager deleted.
+RunManagerKernel is deleted. Good bye :)
+RunManager is deleted.
+G4WT19 > Units table cleared.
+G4WT9 > Destroying WorkerRunManager (0x7f378402ee40)
+G4WT9 > G4 kernel has come to Quit state.
+G4WT9 > UserDetectorConstruction deleted 0
+G4WT9 > UserPhysicsList deleted 0
+G4WT9 > UserActionInitialization deleted 0
+G4WT9 > UserWorkerInitialization deleted 0
+G4WT9 > UserWorkerThreadInitialization deleted 0
+G4WT9 > UserRunAction deleted.
+G4WT28 > Destroying WorkerRunManager (0x7f372c02ee40)
+G4WT28 > G4 kernel has come to Quit state.
+G4WT9 > UserPrimaryGenerator deleted.
+G4WT19 > TransportationManager deleted.
+G4WT28 > UserDetectorConstruction deleted 0
+G4WT28 > UserPhysicsList deleted 0
+G4WT28 > UserActionInitialization deleted 0
+G4WT28 > UserWorkerInitialization deleted 0
+G4WT28 > UserWorkerThreadInitialization deleted 0
+G4WT28 > UserRunAction deleted.
+G4WT19 > Total navigation history collections cleaned: 2
+G4WT9 > RunManager is deleting RunManagerKernel.
+G4WT28 > UserPrimaryGenerator deleted.
+G4WT28 > RunManager is deleting RunManagerKernel.
+G4WT19 > ================== Deleting memory pools ===================
+G4WT9 > G4SDManager deleted.
+G4WT19 > Pool ID '20G4NavigationLevelRep', size : 0.00288 MB
+G4WT28 > G4SDManager deleted.
+G4WT19 > Pool ID '24G4ReferenceCountedHandleIvE', size : 0.000961 MB
+G4WT19 > Pool ID '15G4CountedObjectIvE', size : 0.000961 MB
+G4WT19 > Number of memory pools allocated: 3; of which, static: 0
+G4WT19 > Dynamic pools deleted: 3 / Total memory freed: 0.0048 MB
+G4WT19 > ============================================================
+G4WT19 > G4Allocator objects are deleted.
+G4WT19 > Thread-local UImanager is to be deleted.
+G4WT19 > There should not be any thread-local G4cout/G4cerr hereafter.
+G4WT28 > EventManager deleted.
+G4WT28 > Units table cleared.
+G4WT9 > EventManager deleted.
+G4WT28 > TransportationManager deleted.
+G4WT28 > Total navigation history collections cleaned: 2
+UImanager deleted.GStateManager deleted.
+28 > ================== Deleting memory pools ===================
+StateManager deleted.
+RunManagerKernel is deleted. RunManagerKernel is deleted. Good bye :)
+RunManager is deleted.
+RunManager is deleted.
+G4WT28 > Pool ID '20G4NavigationLevelRG4WT28 > Pool ID '24G4ReferenceCountedHandleIvE', size : 0.000961 MB
+G4WT28 > Pool ID '15G4CountedObjectIvE', size : 0.000961 MB
+G4WT28 > Number of memory pools allocated: 3; of which, static: 0
+G4WT28 > Dynamic pools deleted: 3 / Total memory freed: 0.0048 MB
+G4WT28 > ============================================================
+G4WT28 > G4Allocator objects are deleted.
+G4WT28 > Thread-local UImanager is to be deleted.
+G4WT28 > There should not be any thread-local G4cout/G4cerr hereafter.
+UImanager deleted.
+StateManager deleted.
+RunManagerKernel is deleted. Good bye :)
+RunManager is deleted.
+G4WT9 > TransportationManager deleted.
+G4WT9 > Total navigation history collections cleaned: 2
+G4WT9 > ================== Deleting memory pools ===================
+G4WT9 > Pool ID '20G4NavigationLevelRep', size : 0.00288 MB
+G4WT9 > Pool ID '24G4ReferenceCountedHandleIvE', size : 0.000961 MB
+G4WT9 > Pool ID '15G4CountedObjectIvE', size : 0.000961 MB
+G4WT9 > Number of memory pools allocated: 3; of which, static: 0
+G4WT9 > Dynamic pools deleted: 3 / Total memory freed: 0.0048 MB
+G4WT9 > ============================================================
+G4WT9 > G4Allocator objects are deleted.
+G4WT9 > Thread-local UImanager is to be deleted.
+G4WT9 > There should not be any thread-local G4cout/G4cerr hereafter.
+G4WT14 > Destroying WorkerRunManager (0x7f377002ee40)
+G4WT14 > Destroying WorkerRunManager (0x7f377002ee40)
+G4WT14 > G4 kernel has come to Quit state.
+UImanager deleted.
+StateManager deleted.
+n (id:0) 
+StateManager deleted.
+RunManagerKernel is deleted. Good bye :)
+RunManager is deleted.
+G4WT4 > Pool ID '18G4TouchableHistory', size : 0.00192 MB
+G4WT7 > Destroying WorkerRunManager (0x7f378c02ee40)
+G4WT4 > Pool ID '15G4CountedObjectIvE', size : 0.000961 MB
+G4WT7 > G4 kernel has come to Quit state.
+G4WT14 > UserDetectorConstruction deleted 0
+G4WT7 > UserDetectorConstruction deleted 0
+G4WT7 > UserPhysicsList deleted 0
+G4WT7 > UserActionInitialization deleted 0
+G4WT7 > UserWorkerInitialization deleted 0
+G4WT7 > UserWorkerThreadInitialization deleted 0
+G4WT7 > UserRunAction deleted.
+G4WT14 > UserPhysicsList deleted 0
+G4WT14 > UserActionInitialization deleted 0
+G4WT14 > UserWorkerInitialization deleted 0
+G4WT14 > UserWorkerThreadInitialization deleted 0
+G4WT14 > UserRunAction deleted.
+G4WT4 > Pool ID 'N2B210TrackerHitE', size : 0.00192 MB
+G4WT7 > UserPrimaryGenerator deleted.
+G4WT7 > RunManager is deleting RunManagerKernel.
+G4WT14 > UserPrimaryGenerator deleted.
+G4WT7 > G4SDManager deleted.
+G4WT14 > RunManager is deleting RunManagerKernel.
+G4WT4 > Number of memory pools allocated: 12; of which, static: 0
+G4WT4 > Dynamic pools deleted: 12 / Total memory freed: 33 MB
+G4WT4 > ============================================================
+G4WT14 > G4SDManager deleted.
+G4WT4 > G4Allocator objects are deleted.
+G4WT4 > Thread-local UImanager is to be deleted.
+G4WT7 > EventManager deleted.
+G4WT4 > There should not be any thread-local G4cout/G4cerr hereafter.
+G4WT7 > Units table cleared.
+G4WT7 > TransportationManager deleted.
+G4WT7 > Total navigation history collections cleaned: 2
+G4WT7 > ================== Deleting memory pools ===================
+G4WT7 > Pool ID '20G4NavigationLevelRep', size : 0.00288 MB
+G4WT7 > Pool ID '24G4ReferenceCountedHandleIvE', size : 0.000961 MB
+G4WT7 > Pool ID '15G4CountedObjectIvE', size : 0.000961 MB
+G4WT7 > Number of memory pools allocated: 3; of which, static: 0
+G4WT7 > Dynamic pools deleted: 3 / Total memory freed: 0.0048 MB
+G4WT7 > ============================================================
+G4WT7 > G4Allocator objects are deleted.
+G4WT7 > Thread-local UImanager is to be deleted.
+G4WT30 > Pool ID '7G4Track', size : 24.4 MB
+G4WT7 > There should not be any thread-local G4cout/G4cerr hereafter.
+UImanager deleted.
+StateManager deleteStateManager deleted.
+RunManagerKernel isRunManagerKernel is deleted. Good bye :)
+RunManager is deleted.
+eted. Good bye :)
+G4WT14 > EventManager deleted.
+RunManager is deleted.RunManagerKernel is delRunManagerKernel is deleted. Good bye :)
+RunManager is deleted.
+G4WT14 > Units table cleared.
+G4WT14 > TransportationManager deleted.
+G4WT14 > Total navigation history collections cleaned: 15
+G4WT14 > ================== Deleting memory pools ===================
+G4WT14 > Pool ID '20G4NavigationLevelRep', size : 0.0211 MB
+G4WT24 > Destroying WorkerRunManager (0x7f375402ee40)
+G4WT14 > Pool ID '24G4ReferenceCountedHandleIvE', size : 0.000961 MB
+G4WT24 > G4 kernel has come to Quit state.
+G4WT14 > Pool ID '7G4Event', size : 0.000961 MB
+G4WT14 > Pool ID '15G4PrimaryVertex', size : 0.000961 MB
+G4WT14 > Pool ID '17G4PrimaryParticle', size : 0.000961 MB
+G4WT24 > UserDetectorConstruction deleted 0
+G4WT24 > UserPhysicsList deleted 0
+G4WT14 > Pool ID '15G4HCofThisEvent', size : 0.000961 MB
+G4WT24 > UserActionInitialization deleted 0
+G4WT14 > Pool ID '16G4HitsCollection', size : 0.000961 MB
+G4WT24 > UserWorkerInitialization deleted 0
+G4WT14 > Pool ID '17G4DynamicParticle', size : 12.1 MB
+G4WT24 > UserWorkerThreadInitialization deleted 0
+G4WT24 > UserRunAction deleted.
+G4WT24 > UserPrimaryGenerator deleted.
+G4WT24 > RunManager is deleting RunManagerKernel.
+G4WT24 > G4SDManager deleted.
+G4WT24 > EventManager deleted.
+G4WT24 > Units table cleared.
+G4WT24 > TransportationManager deleted.
+G4WT24 > Total navigation history collections cleaned: 2
+G4WT24 > ================== Deleting memory pools ===================
+G4WT24 > Pool ID '20G4NavigationLevelRep', size : 0.00288 MB
+G4WT24 > Pool ID '24G4ReferenceCountedHandleIvE', size : 0.000961 MB
+G4WT24 > Pool ID '15G4CountedObjectIvE', size : 0.000961 MB
+G4WT24 > Number of memory pools allocated: 3; of which, static: 0
+G4WT24 > Dynamic pools deleted: 3 / Total memory freed: 0.0048 MB
+G4WT24 > ============================================================
+G4WT24 > G4Allocator objects are deleted.
+G4WT24 > Thread-local UImanager is to be deleted.
+G4WT24 > There should not be any thread-local G4cout/G4cerr hereafter.
+UImanager deleted.
+StateManager deleted.
+RunManagerKernel is deleted. Good bye :)
+RunManager is deleted.
+G4WT13 > Destroying WorkerRunManager (0x7f377402ee40)
+G4WT13 > G4 kernel has come to Quit state.
+G4WT14 > Pool ID '7G4Track', size : 24.2 MB
+G4WT13 > UserDetectorConstruction deleted 0
+G4WT13 > UserPhysicsList deleted 0
+G4WT13 > UserActionInitialization deleted 0
+G4WT13 > UserWorkerInitialization deleted 0
+G4WT13 > UserWorkerThreadInitialization deleted 0
+G4WT13 > UserRunAction deleted.
+G4WT13 > UserPrimaryGenerator deleted.
+G4WT13 > RunManager is deleting RunManagerKernel.
+G4WT13 > G4SDManager deleted.
+G4WT13 > EventManager deleted.
+G4WT18 > Destroying WorkerRunManager (0x7f376002ee40)
+G4WT18 > G4 kernel has come to Quit state.
+G4WT13 > Units table cleared.
+G4WT18 > UserDetectorConstruction deleted 0
+G4WT18 > UserPhysicsList deleted 0
+G4WT18 > UserActionInitialization deleted 0
+G4WT18 > UserWorkerInitialization deleted 0
+G4WT18 > UserWorkerThreadInitialization deleted 0
+G4WT18 > UserRunAction deleted.
+G4WT18 > UserPrimaryGenerator deleted.
+G4WT18 > RunManager is deleting RunManagerKernel.
+G4WT18 > G4SDManager deleted.
+G4WT13 > TransportationManager deleted.
+G4WT13 > Total navigation history collections cleaned: 2
+G4WT13 > ================== Deleting memory pools ===================
+G4WT18 > EventManager deleted.
+G4WT13 > Pool ID '20G4NavigationLevelRep', size : 0.00288 MB
+G4WT5 > Destroying WorkerRunManager (0x7f379802ee40)
+G4WT18 > Units table cleared.
+G4WT5 > G4 kernel has come to Quit state.
+G4WT13 > Pool ID '24G4ReferenceCountedHandleIvE', size : 0.000961 MB
+G4WT13 > Pool ID '15G4CountedObjectIvE', size : 0.000961 MB
+G4WT13 > Number of memory pools allocated: 3; of which, static: 0
+G4WT5 > UserDetectorConstruction deleted 0
+G4WT13 > Dynamic pools deleted: 3 / Total memory freed: 0.0048 MB
+G4WT13 > ============================================================
+G4WT5 > UserPhysicsList deleted 0
+G4WT13 > G4Allocator objects are deleted.
+G4WT18 > TransportationManager deleted.
+G4WT18 > Total navigation history collections cleaned: 2
+G4WT18 > ================== Deleting memory pools ===================
+G4WT18 > Pool ID '20G4NavigationLevelRep', size : 0.00288 MB
+G4WT18 > Pool ID '24G4ReferenceCountedHandleIvE', size : 0.000961 MB
+G4WT18 > Pool ID '15G4CountedObjectIvE', size : 0.000961 MB
+G4WT18 > Number of memory pools allocated: 3; of which, static: 0
+G4WT18 > Dynamic pools deleted: 3 / Total memory freed: 0.0048 MB
+G4WT5 > UserActionInitialization deleted 0
+G4WT13 > Thread-local UImanager is to be deleted.
+G4WT13 > There should not be any thread-local G4cout/G4cerr hereafter.
+G4WT5 > UserWorkerInitialization deleted 0
+G4WT18 > ============================================================
+G4WT18 > G4Allocator objects are deleted.
+G4WT18 > Thread-local UImanager is to be deleted.
+G4WT18 > There should not be any thread-local G4cout/G4cerr hereafter.
+G4WT5 > UserWorkerThreadInitialization deleted 0
+G4WT5 > UserRunAction deleted.
+UImanager deleted.
+StateManager deleted.
+T5 > UserPrimaryGenerator deleted.
+UImanager deleted.
+StateManager deleted.
+T5 > UserPrimaryGenerator deleted.
+StateManager deleted.
+RunManagerKernel is deleted. Good bye :)
+Kernel.
+RunManagerKernel is deRunManagerKernel is deleted. Good bye :)
+RunManager is deleted.
+eted. Good bye :)
+RunManager is deleted.
+RunManager is deleted.
+RunManager is deleted.
+G4WT5 > G4SDManager deleted.
+G4WT5 > EventManager deleted.
+G4WT5 > Units table cleared.
+G4WT5 > TransportationManager deleted.
+G4WT5 > Total navigation history collections cleaned: 2
+G4WT6 > Destroying WorkerRunManager (0x7f379402ee40)
+G4WT5 > ================== Deleting memory pools ===================
+G4WT6 > G4 kernel has come to Quit state.
+G4WT5 > Pool ID '20G4NavigationLevelRep', size : 0.00288 MB
+G4WT5 > Pool ID '24G4ReferenceCountedHandleIvE', size : 0.000961 MB
+G4WT5 > Pool ID '15G4CountedObjectIvE', size : 0.000961 MB
+G4WT6 > UserDetectorConstruction deleted 0
+G4WT5 > Number of memory pools allocated: 3; of which, static: 0
+G4WT6 > UserPhysicsList deleted 0
+G4WT6 > UserActionInitialization deleted 0
+G4WT6 > UserWorkerInitialization deleted 0
+G4WT6 > UserWorkerThreadInitialization deleted 0
+G4WT6 > UserRunAction deleted.
+G4WT5 > Dynamic pools deleted: 3 / Total memory freed: 0.0048 MB
+G4WT5 > ============================================================
+G4WT5 > G4Allocator objects are deleted.
+G4WT6 > UserPrimaryGenerator deleted.
+G4WT6 > RunManager is deleting RunManagerKernel.
+G4WT5 > Thread-local UImanager is to be deleted.
+G4WT5 > There should not be any thread-local G4cout/G4cerr hereafter.
+G4WT6 > G4SDManager deleted.
+UImanager deleted.
+StateManager deleted.
+RunManagerKernel is deleted. Good bye :)
+RunManager is deleted.
+G4WT21 > Destroying WorkerRunManager (0x7f375002ee40)
+G4WT21 > G4 kernel has come to Quit state.
+G4WT21 > UserDetectorConstruction deleted 0
+G4WT21 > UserPhysicsList deleted 0
+G4WT21 > UserActionInitialization deleted 0
+G4WT21 > UserWorkerInitialization deleted 0
+G4WT6 > EventManager deleted.
+G4WT21 > UserWorkerThreadInitialization deleted 0
+G4WT21 > UserRunAction deleted.
+G4WT21 > UserPrimaryGenerator deleted.
+G4WT21 > RunManager is deleting RunManagerKernel.
+G4WT6 > Units table cleared.
+G4WT21 > G4SDManager deleted.
+G4WT21 > EventManager deleted.
+G4WT11 > Destroying WorkerRunManager (0x7f377c02ee40)
+G4WT11 > G4 kernel has come to Quit state.
+G4WT21 > Units table cleared.
+G4WT6 > TransportationManager deleted.
+G4WT11 > UserDetectorConstruction deleted 0
+G4WT11 > UserPhysicsList deleted 0
+G4WT14 > Pool ID '18G4TouchableHistory', size : 0.00192 MB
+G4WT14 > Pool ID '15G4CountedObjectIvE', size : 0.000961 MB
+G4WT14 > Pool ID 'N2B210TrackerHitE', size : 0.00192 MB
+G4WT6 > Total navigation history collections cleaned: 2
+G4WT0 > Destroying WorkerRunManager (0x7f37b002ee20)
+G4WT0 > G4 kernel has come to Quit state.
+G4WT11 > UserActionInitialization deleted 0
+G4WT11 > UserWorkerInitialization deleted 0
+G4WT11 > UserWorkerThreadInitialization deleted 0
+G4WT14 > Number of memory pools allocated: 12; of which, static: 0
+G4WT14 > Dynamic pools deleted: 12 / Total memory freed: 36 MB
+G4WT21 > TransportationManager deleted.
+G4WT21 > Total navigation history collections cleaned: 2
+G4WT6 > ================== Deleting memory pools ===================
+G4WT6 > Pool ID '20G4NavigationLevelRep', size : 0.00288 MB
+G4WT14 > ============================================================
+G4WT14 > G4Allocator objects are deleted.
+G4WT14 > Thread-local UImanager is to be deleted.
+G4WT21 > ================== Deleting memory pools ===================
+G4WT15 > Destroying WorkerRunManager (0x7f376c02ee40)
+G4WT15 > G4 kernel has come to Quit state.
+G4WT11 > UserRunAction deleted.
+G4WT6 > Pool ID '24G4ReferenceCountedHandleIvE', size : 0.000961 MB
+G4WT0 > UserDetectorConstruction deleted 0
+G4WT11 > UserPrimaryGenerator deleted.
+G4WT11 > RunManager is deleting RunManagerKernel.
+G4WT15 > Deleting G4Run (id:0) 
+G4WT6 > Pool ID '15G4CountedObjectIvE', size : 0.000961 MB
+G4WT11 > G4SDManager deleted.
+G4WT14 > There should not be any thread-local G4cout/G4cerr hereafter.
+G4WT31 > Destroying WorkerRunManager (0x7f371c02ee40)
+G4WT31 > G4 kernel has come to Quit state.
+G4WT21 > Pool ID '20G4NavigationLevelRep', size : 0.00288 MB
+G4WT0 > UserPhysicsList deleted 0
+G4WT15 > UserDetectorConstruction deleted 0
+G4WT15 > UserPhysicsList deleted 0
+G4WT31 > Deleting G4Run (id:0) 
+G4WT6 > Number of memory pools allocated: 3; of which, static: 0
+G4WT31 > UserDetectorConstruction deleted 0
+G4WT31 > UserDetectorConstruction deleted 0
+G4WT31 > UserPhysicsList deleted 0
+UImanager deleted.
+StateManager deleted.itialization deleted 0
+StateManager deleted.
+RunManagerKernel is deleted. Good bye :)
+ 0
+RunManagerKernel is deleted. Good bye :)
+RunManager is deleted.
+adInitialization deleted 0
+RunManager is deleted.
+G4WT31 > UserRunAction deleted.
+G4WT0 > UserActionInitialization deleted 0
+G4WT15 > UserActionInitialization deleted 0
+G4WT15 > UserWorkerInitialization deleted 0
+G4WT21 > Pool ID '24G4ReferenceCountedHandleIvE', size : 0.000961 MB
+G4WT11 > EventManager deleted.
+G4WT31 > UserPrimaryGenerator deleted.
+G4WT31 > RunManager is deleting RunManagerKernel.
+G4WT0 > UserWorkerInitialization deleted 0
+G4WT15 > UserWorkerThreadInitialization deleted 0
+G4WT15 > UserRunAction deleted.
+G4WT6 > Dynamic pools deleted: 3 / Total memory freed: 0.0048 MB
+G4WT15 > UserPrimaryGenerator deleted.
+G4WT15 > RunManager is deleting RunManagerKernel.
+G4WT11 > Units table cleared.
+G4WT0 > UserWorkerThreadInitialization deleted 0
+G4WT0 > UserRunAction deleted.
+G4WT21 > Pool ID '15G4CountedObjectIvE', size : 0.000961 MB
+G4WT6 > ============================================================
+G4WT15 > G4SDManager deleted.
+G4WT0 > UserPrimaryGenerator deleted.
+G4WT0 > RunManager is deleting RunManagerKernel.
+G4WT6 > G4Allocator objects are deleted.
+G4WT6 > Thread-local UImanager is to be deleted.
+G4WT0 > G4SDManager deleted.
+G4WT21 > Number of memory pools allocated: 3; of which, static: 0
+G4WT11 > TransportationManager deleted.
+G4WT6 > There should not be any thread-local G4cout/G4cerr hereafter.
+G4WT31 > G4SDManager deleted.
+G4WT21 > Dynamic pools deleted: 3 / Total memory freed: 0.0048 MB
+G4WT21 > ============================================================
+G4WT11 > Total navigation history collections cleaned: 2
+G4WT21 > G4Allocator objects are deleted.
+G4WT11 > ================== Deleting memory pools ===================
+G4WT21 > Thread-local UImanager is to be deleted.
+G4WT15 > EventManager deleted.
+G4WT21 > There should not be any thread-local G4cout/G4cerr hereafter.
+G4WT15 > Units table cleared.
+G4WT0 > EventManager deleted.
+G4WT0 > EventManager deleted.
+UImanager deleted.
+G4WT11 > Pool ID '20G4NavigationLevelRep', size : 0.00288 MB
+G4WT11 > Pool ID '20G4NavigationLevelRep', size : 0.00288 MB
+StateManager deleted.
+RunManagerKernel is deleted. RunManagerKernel is deleted. Good bye :)
+RunManager is deleted.
+RunManager is deleted.
+G4WT11 > Pool ID '24G4ReferenceCountedHandleIvE', size : 0.000961 MB
+G4WT15 > TransportationManager deleted.
+G4WT31 > EventManager deleted.
+G4WT11 > Pool ID '15G4CountedObjectIvE', size : 0.000961 MB
+G4WT11 > Pool ID '15G4CountedObjectIvE', size : 0.000961 MB
+G4WT15 > Total navigation history collections cleaned: 15
+G4WT15 > Total navigation history collections cleaned: 15
+G4WT31 > Units table cleared.
+UImanager deleted.
+StateManager deleted.
+===== Deleting memory pools ===================
+StateManager deleted.
+RunManagerKernel is deleted. Good bye :)
+RunManager is deleted.
+eted. Good bye :)
+G4WT11 > Number of memory pools allocated: 3; of which, static: 0
+RunManager is deleted.
+G4WT31 > TransportationManager deleted.
+G4WT31 > Total navigation history collections cleaned: 17
+G4WT0 > TransportationManager deleted.
+G4WT11 > Dynamic pools deleted: 3 / Total memory freed: 0.0048 MB
+G4WT11 > ============================================================
+G4WT31 > ================== Deleting memory pools ===================
+G4WT0 > Total navigation history collections cleaned: 2
+G4WT15 > Pool ID '20G4NavigationLevelRep', size : 0.0211 MB
+G4WT11 > G4Allocator objects are deleted.
+G4WT11 > Thread-local UImanager is to be deleted.
+G4WT11 > There should not be any thread-local G4cout/G4cerr hereafter.
+G4WT15 > Pool ID '24G4ReferenceCountedHandleIvE', size : 0.000961 MB
+G4WT31 > Pool ID '20G4NavigationLevelRep', size : 0.024 MB
+G4WT0 > ================== Deleting memory pools ===================
+G4WT31 > Pool ID '24G4ReferenceCountedHandleIvE', size : 0.000961 MB
+G4WT15 > Pool ID '7G4Event', size : 0.000961 MB
+G4WT31 > Pool ID '7G4Event', size : 0.000961 MB
+G4WT15 > Pool ID '15G4PrimaryVertex', size : 0.000961 MB
+G4WT15 > Pool ID '15G4PrimaryVertex', size : 0.000961 MB
+G4WT0 > Pool ID '20G4NavigationLevelRep', size : 0.00288 MB
+UImanager deleted.
+G4WT31 > Pool ID '15G4PrimaryVertex', size : 0.000961 MB
+G4WT31 > Pool ID '15G4PrimaryVertex', size : 0.000961 MB
+StateManager deleted.
+RunManagerKernel is deleted. Good bye :)
+ize : 0.000961 MB
+RunManagerKernel is deleted. Good bye :)
+RunManager is deleted.
+CofThisEvent', size : 0.000961 MB
+RunManager is deleted.
+G4WT31 > Pool ID '16G4HitsCollection', size : 0.000961 MB
+G4WT0 > Pool ID '24G4ReferenceCountedHandleIvE', size : 0.000961 MB
+G4WT15 > Pool ID '17G4PrimaryParticle', size : 0.000961 MB
+G4WT31 > Pool ID '17G4DynamicParticle', size : 11.8 MB
+G4WT0 > Pool ID '15G4CountedObjectIvE', size : 0.000961 MB
+G4WT15 > Pool ID '15G4HCofThisEvent', size : 0.000961 MB
+G4WT0 > Number of memory pools allocated: 3; of which, static: 0
+G4WT15 > Pool ID '16G4HitsCollection', size : 0.000961 MB
+G4WT0 > Dynamic pools deleted: 3 / Total memory freed: 0.0048 MB
+G4WT0 > ============================================================
+G4WT0 > G4Allocator objects are deleted.
+G4WT0 > Thread-local UImanager is to be deleted.
+G4WT0 > There should not be any thread-local G4cout/G4cerr hereafter.
+G4WT15 > Pool ID '17G4DynamicParticle', size : 12.2 MB
+UImanager deleted.
+StateManager deleted.
+RunManagerKernel is deleted. Good bye :)
+RunManager is deleted.
+G4WT31 > Pool ID '7G4Track', size : 23.7 MB
+G4WT15 > Pool ID '7G4Track', size : 24.5 MB
+G4WT30 > Pool ID '18G4TouchableHistory', size : 0.00192 MB
+G4WT30 > Pool ID '15G4CountedObjectIvE', size : 0.000961 MB
+G4WT30 > Pool ID 'N2B210TrackerHitE', size : 0.00192 MB
+G4WT30 > Number of memory pools allocated: 12; of which, static: 0
+G4WT30 > Dynamic pools deleted: 12 / Total memory freed: 37 MB
+G4WT30 > ============================================================
+G4WT30 > G4Allocator objects are deleted.
+G4WT30 > Thread-local UImanager is to be deleted.
+G4WT30 > There should not be any thread-local G4cout/G4cerr hereafter.
+UImanager deleted.
+StateManager deleted.
+RunManagerKernel is deleted. Good bye :)
+RunManager is deleted.
+G4WT31 > Pool ID '18G4TouchableHistory', size : 0.00192 MB
+G4WT31 > Pool ID '15G4CountedObjectIvE', size : 0.000961 MB
+G4WT31 > Pool ID 'N2B210TrackerHitE', size : 0.00192 MB
+G4WT31 > Number of memory pools allocated: 12; of which, static: 0
+G4WT31 > Dynamic pools deleted: 12 / Total memory freed: 36 MB
+G4WT31 > ============================================================
+G4WT31 > G4Allocator objects are deleted.
+G4WT31 > Thread-local UImanager is to be deleted.
+G4WT31 > There should not be any thread-local G4cout/G4cerr hereafter.
+UImanager deleted.
+StateManager deleted.
+RunManagerKernel is deleted. Good bye :)
+RunManager is deleted.
+G4WT15 > Pool ID '18G4TouchableHistory', size : 0.00192 MB
+G4WT15 > Pool ID '15G4CountedObjectIvE', size : 0.000961 MB
+G4WT15 > Pool ID 'N2B210TrackerHitE', size : 0.00192 MB
+G4WT15 > Number of memory pools allocated: 12; of which, static: 0
+G4WT15 > Dynamic pools deleted: 12 / Total memory freed: 37 MB
+G4WT15 > ============================================================
+G4WT15 > G4Allocator objects are deleted.
+G4WT15 > Thread-local UImanager is to be deleted.
+G4WT15 > There should not be any thread-local G4cout/G4cerr hereafter.
+UImanager deleted.
+StateManager deleted.
+RunManagerKernel is deleted. Good bye :)
+RunManager is deleted.
+G4 kernel has come to Quit state.
+Deleting G4Run (id:0) 
+UserDetectorConstruction deleted 0x56270fef18f0
+UserPhysicsList deleted 0x56271013d900
+UserActionInitialization deleted 0x5627101bce00
+UserWorkerInitialization deleted 0
+UserWorkerThreadInitialization deleted 0x56271373e440
+UserRunAction deleted.
+UserPrimaryGenerator deleted.
+RunManager is deleting RunManagerKernel.
+G4SDManager deleted.
+EventManager deleted.
+Units table cleared.
+TransportationManager deleted.
+Total navigation history collections cleaned: 3
+G4RNGHelper object is deleted.
+================== Deleting memory pools ===================
+Pool ID '20G4NavigationLevelRep', size : 0.00288 MB
+Pool ID '24G4ReferenceCountedHandleIvE', size : 0.000961 MB
+Pool ID '15G4CountedObjectIvE', size : 0.000961 MB
+Number of memory pools allocated: 3; of which, static: 0
+Dynamic pools deleted: 3 / Total memory freed: 0.0048 MB
+============================================================
+G4Allocator objects are deleted.
+UImanager deleted.
+StateManager deleted.
+RunManagerKernel is deleted. Good bye :)
+RunManager is deleted.
