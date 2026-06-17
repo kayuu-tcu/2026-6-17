@@ -2,4 +2,4 @@
 /process/verbose 0
 /run/initialize
 /run/setCut 0.01 mm
-/run/beamOn 5
+/run/beamOn 50000

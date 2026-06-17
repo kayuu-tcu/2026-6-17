@@ -42,7 +42,7 @@
 #include "G4UrbanFluctuation.hh"
 #include "G4LossFluctuationDummy.hh"
 #include "G4MyIonFluctuations.hh"
-#include "G4AtimaFluctuations.hh"
+#include "G4MyAtimaFluctuations.hh"
 #include "G4PAIModel.hh"
 #include "G4PAIPhotModel.hh"
 #include "G4EmParameters.hh"
@@ -57,7 +57,7 @@ G4VEmFluctuationModel* G4MyEmStandUtil::ModelOfFluctuations(G4bool isIon)
     f = new G4LossFluctuationDummy();
   } else if (isIon) {
       // f = new G4MyIonFluctuations();
-    f = new G4AtimaFluctuations();
+    f = new G4MyAtimaFluctuations();
     // f = new G4PAIModel();
     // f = new G4PAIPhotModel();
   } else if (ftype == fUrbanFluctuation) {

@@ -1,19 +1,19 @@
 void charge()
 {
-    TFile* file = TFile::Open("Edeposit.root");
+    TFile* file = TFile::Open("Edeposit29-60.root");
     TTree* tree = (TTree*)file->Get("tree");
 
     // 改这里可以选单个离子，比如 "Z == 92" 或 "Z == 92 && A == 238"
-    double z = 60; // 
+    double z = 59; // 
     TCut cut = Form("Z == %d", (int)z);
 
 
-    TH1D* h0 = new TH1D("h0", "QEnter;Q;Counts", 100, z-2, z+2);
-    TH1D* h1 = new TH1D("h1", "QEnter;Q;Counts", 100, z-2, z+2);
-    TH1D* h2 = new TH1D("h2", "QEnter;Q;Counts", 100, z-2, z+2);
-    TH1D* h3 = new TH1D("h3", "QEnter;Q;Counts", 100, z-2, z+2);
-    TH1D* h4 = new TH1D("h4", "QEnter;Q;Counts", 100, z-2, z+2);
-    TH1D* h5 = new TH1D("h5", "QEnter;Q;Counts", 100, z-2, z+2);
+    TH1D* h0 = new TH1D("h0", "QEnter;Q;Counts", 100, z-3, z+3);
+    TH1D* h1 = new TH1D("h1", "QEnter;Q;Counts", 100, z-3, z+3);
+    TH1D* h2 = new TH1D("h2", "QEnter;Q;Counts", 100, z-3, z+3);
+    TH1D* h3 = new TH1D("h3", "QEnter;Q;Counts", 100, z-3, z+3);
+    TH1D* h4 = new TH1D("h4", "QEnter;Q;Counts", 100, z-3, z+3);
+    TH1D* h5 = new TH1D("h5", "QEnter;Q;Counts", 100, z-3, z+3);
 
     tree->Draw("QEnter0>>h0", cut, "goff");
     tree->Draw("QEnter1>>h1", cut, "goff");

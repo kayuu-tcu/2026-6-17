@@ -33,6 +33,8 @@ void IonChargeInfo::RecordChargeChange(G4int newQ,
   ++fNChargeChanges;
 }
 
+// Original Print() body was commented out. The header declares Print() override,
+// so an active definition is needed for the class vtable and dynamic_cast users.
 void IonChargeInfo::Print() const
 {
   G4cout << "IonChargeInfo: initialQ=" << fInitialQ

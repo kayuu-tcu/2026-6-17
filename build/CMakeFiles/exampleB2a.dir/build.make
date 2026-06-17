@@ -135,9 +135,22 @@ CMakeFiles/exampleB2a.dir/src/EventAction.cc.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/exampleB2a.dir/src/EventAction.cc.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/g2581902/geant4/examples/basic/B8/B2a/src/EventAction.cc -o CMakeFiles/exampleB2a.dir/src/EventAction.cc.s
 
+CMakeFiles/exampleB2a.dir/src/G4MyAtimaFluctuations.cc.o: CMakeFiles/exampleB2a.dir/flags.make
+CMakeFiles/exampleB2a.dir/src/G4MyAtimaFluctuations.cc.o: ../src/G4MyAtimaFluctuations.cc
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/g2581902/geant4/examples/basic/B8/B2a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/exampleB2a.dir/src/G4MyAtimaFluctuations.cc.o"
+	/usr/bin/c++  $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -o CMakeFiles/exampleB2a.dir/src/G4MyAtimaFluctuations.cc.o -c /home/g2581902/geant4/examples/basic/B8/B2a/src/G4MyAtimaFluctuations.cc
+
+CMakeFiles/exampleB2a.dir/src/G4MyAtimaFluctuations.cc.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/exampleB2a.dir/src/G4MyAtimaFluctuations.cc.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/g2581902/geant4/examples/basic/B8/B2a/src/G4MyAtimaFluctuations.cc > CMakeFiles/exampleB2a.dir/src/G4MyAtimaFluctuations.cc.i
+
+CMakeFiles/exampleB2a.dir/src/G4MyAtimaFluctuations.cc.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/exampleB2a.dir/src/G4MyAtimaFluctuations.cc.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/g2581902/geant4/examples/basic/B8/B2a/src/G4MyAtimaFluctuations.cc -o CMakeFiles/exampleB2a.dir/src/G4MyAtimaFluctuations.cc.s
+
 CMakeFiles/exampleB2a.dir/src/G4MyEmLivermorePhysics.cc.o: CMakeFiles/exampleB2a.dir/flags.make
 CMakeFiles/exampleB2a.dir/src/G4MyEmLivermorePhysics.cc.o: ../src/G4MyEmLivermorePhysics.cc
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/g2581902/geant4/examples/basic/B8/B2a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/exampleB2a.dir/src/G4MyEmLivermorePhysics.cc.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/g2581902/geant4/examples/basic/B8/B2a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/exampleB2a.dir/src/G4MyEmLivermorePhysics.cc.o"
 	/usr/bin/c++  $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -o CMakeFiles/exampleB2a.dir/src/G4MyEmLivermorePhysics.cc.o -c /home/g2581902/geant4/examples/basic/B8/B2a/src/G4MyEmLivermorePhysics.cc
 
 CMakeFiles/exampleB2a.dir/src/G4MyEmLivermorePhysics.cc.i: cmake_force
@@ -150,7 +163,7 @@ CMakeFiles/exampleB2a.dir/src/G4MyEmLivermorePhysics.cc.s: cmake_force
 
 CMakeFiles/exampleB2a.dir/src/G4MyEmStandUtil.cc.o: CMakeFiles/exampleB2a.dir/flags.make
 CMakeFiles/exampleB2a.dir/src/G4MyEmStandUtil.cc.o: ../src/G4MyEmStandUtil.cc
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/g2581902/geant4/examples/basic/B8/B2a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/exampleB2a.dir/src/G4MyEmStandUtil.cc.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/g2581902/geant4/examples/basic/B8/B2a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/exampleB2a.dir/src/G4MyEmStandUtil.cc.o"
 	/usr/bin/c++  $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -o CMakeFiles/exampleB2a.dir/src/G4MyEmStandUtil.cc.o -c /home/g2581902/geant4/examples/basic/B8/B2a/src/G4MyEmStandUtil.cc
 
 CMakeFiles/exampleB2a.dir/src/G4MyEmStandUtil.cc.i: cmake_force
@@ -163,7 +176,7 @@ CMakeFiles/exampleB2a.dir/src/G4MyEmStandUtil.cc.s: cmake_force
 
 CMakeFiles/exampleB2a.dir/src/G4MyIonFluctuations.cc.o: CMakeFiles/exampleB2a.dir/flags.make
 CMakeFiles/exampleB2a.dir/src/G4MyIonFluctuations.cc.o: ../src/G4MyIonFluctuations.cc
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/g2581902/geant4/examples/basic/B8/B2a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/exampleB2a.dir/src/G4MyIonFluctuations.cc.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/g2581902/geant4/examples/basic/B8/B2a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/exampleB2a.dir/src/G4MyIonFluctuations.cc.o"
 	/usr/bin/c++  $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -o CMakeFiles/exampleB2a.dir/src/G4MyIonFluctuations.cc.o -c /home/g2581902/geant4/examples/basic/B8/B2a/src/G4MyIonFluctuations.cc
 
 CMakeFiles/exampleB2a.dir/src/G4MyIonFluctuations.cc.i: cmake_force
@@ -174,9 +187,22 @@ CMakeFiles/exampleB2a.dir/src/G4MyIonFluctuations.cc.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/exampleB2a.dir/src/G4MyIonFluctuations.cc.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/g2581902/geant4/examples/basic/B8/B2a/src/G4MyIonFluctuations.cc -o CMakeFiles/exampleB2a.dir/src/G4MyIonFluctuations.cc.s
 
+CMakeFiles/exampleB2a.dir/src/G4MyLindhardSorensenIonModel.cc.o: CMakeFiles/exampleB2a.dir/flags.make
+CMakeFiles/exampleB2a.dir/src/G4MyLindhardSorensenIonModel.cc.o: ../src/G4MyLindhardSorensenIonModel.cc
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/g2581902/geant4/examples/basic/B8/B2a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/exampleB2a.dir/src/G4MyLindhardSorensenIonModel.cc.o"
+	/usr/bin/c++  $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -o CMakeFiles/exampleB2a.dir/src/G4MyLindhardSorensenIonModel.cc.o -c /home/g2581902/geant4/examples/basic/B8/B2a/src/G4MyLindhardSorensenIonModel.cc
+
+CMakeFiles/exampleB2a.dir/src/G4MyLindhardSorensenIonModel.cc.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/exampleB2a.dir/src/G4MyLindhardSorensenIonModel.cc.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/g2581902/geant4/examples/basic/B8/B2a/src/G4MyLindhardSorensenIonModel.cc > CMakeFiles/exampleB2a.dir/src/G4MyLindhardSorensenIonModel.cc.i
+
+CMakeFiles/exampleB2a.dir/src/G4MyLindhardSorensenIonModel.cc.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/exampleB2a.dir/src/G4MyLindhardSorensenIonModel.cc.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/g2581902/geant4/examples/basic/B8/B2a/src/G4MyLindhardSorensenIonModel.cc -o CMakeFiles/exampleB2a.dir/src/G4MyLindhardSorensenIonModel.cc.s
+
 CMakeFiles/exampleB2a.dir/src/G4MyUniversalFluctuation.cc.o: CMakeFiles/exampleB2a.dir/flags.make
 CMakeFiles/exampleB2a.dir/src/G4MyUniversalFluctuation.cc.o: ../src/G4MyUniversalFluctuation.cc
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/g2581902/geant4/examples/basic/B8/B2a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/exampleB2a.dir/src/G4MyUniversalFluctuation.cc.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/g2581902/geant4/examples/basic/B8/B2a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/exampleB2a.dir/src/G4MyUniversalFluctuation.cc.o"
 	/usr/bin/c++  $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -o CMakeFiles/exampleB2a.dir/src/G4MyUniversalFluctuation.cc.o -c /home/g2581902/geant4/examples/basic/B8/B2a/src/G4MyUniversalFluctuation.cc
 
 CMakeFiles/exampleB2a.dir/src/G4MyUniversalFluctuation.cc.i: cmake_force
@@ -189,7 +215,7 @@ CMakeFiles/exampleB2a.dir/src/G4MyUniversalFluctuation.cc.s: cmake_force
 
 CMakeFiles/exampleB2a.dir/src/G4MyionIonisation.cc.o: CMakeFiles/exampleB2a.dir/flags.make
 CMakeFiles/exampleB2a.dir/src/G4MyionIonisation.cc.o: ../src/G4MyionIonisation.cc
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/g2581902/geant4/examples/basic/B8/B2a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/exampleB2a.dir/src/G4MyionIonisation.cc.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/g2581902/geant4/examples/basic/B8/B2a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/exampleB2a.dir/src/G4MyionIonisation.cc.o"
 	/usr/bin/c++  $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -o CMakeFiles/exampleB2a.dir/src/G4MyionIonisation.cc.o -c /home/g2581902/geant4/examples/basic/B8/B2a/src/G4MyionIonisation.cc
 
 CMakeFiles/exampleB2a.dir/src/G4MyionIonisation.cc.i: cmake_force
@@ -202,7 +228,7 @@ CMakeFiles/exampleB2a.dir/src/G4MyionIonisation.cc.s: cmake_force
 
 CMakeFiles/exampleB2a.dir/src/IonChargeInfo.cc.o: CMakeFiles/exampleB2a.dir/flags.make
 CMakeFiles/exampleB2a.dir/src/IonChargeInfo.cc.o: ../src/IonChargeInfo.cc
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/g2581902/geant4/examples/basic/B8/B2a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/exampleB2a.dir/src/IonChargeInfo.cc.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/g2581902/geant4/examples/basic/B8/B2a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/exampleB2a.dir/src/IonChargeInfo.cc.o"
 	/usr/bin/c++  $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -o CMakeFiles/exampleB2a.dir/src/IonChargeInfo.cc.o -c /home/g2581902/geant4/examples/basic/B8/B2a/src/IonChargeInfo.cc
 
 CMakeFiles/exampleB2a.dir/src/IonChargeInfo.cc.i: cmake_force
@@ -215,7 +241,7 @@ CMakeFiles/exampleB2a.dir/src/IonChargeInfo.cc.s: cmake_force
 
 CMakeFiles/exampleB2a.dir/src/MyQBBC.cc.o: CMakeFiles/exampleB2a.dir/flags.make
 CMakeFiles/exampleB2a.dir/src/MyQBBC.cc.o: ../src/MyQBBC.cc
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/g2581902/geant4/examples/basic/B8/B2a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/exampleB2a.dir/src/MyQBBC.cc.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/g2581902/geant4/examples/basic/B8/B2a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/exampleB2a.dir/src/MyQBBC.cc.o"
 	/usr/bin/c++  $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -o CMakeFiles/exampleB2a.dir/src/MyQBBC.cc.o -c /home/g2581902/geant4/examples/basic/B8/B2a/src/MyQBBC.cc
 
 CMakeFiles/exampleB2a.dir/src/MyQBBC.cc.i: cmake_force
@@ -228,7 +254,7 @@ CMakeFiles/exampleB2a.dir/src/MyQBBC.cc.s: cmake_force
 
 CMakeFiles/exampleB2a.dir/src/PrimaryGeneratorAction.cc.o: CMakeFiles/exampleB2a.dir/flags.make
 CMakeFiles/exampleB2a.dir/src/PrimaryGeneratorAction.cc.o: ../src/PrimaryGeneratorAction.cc
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/g2581902/geant4/examples/basic/B8/B2a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/exampleB2a.dir/src/PrimaryGeneratorAction.cc.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/g2581902/geant4/examples/basic/B8/B2a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/exampleB2a.dir/src/PrimaryGeneratorAction.cc.o"
 	/usr/bin/c++  $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -o CMakeFiles/exampleB2a.dir/src/PrimaryGeneratorAction.cc.o -c /home/g2581902/geant4/examples/basic/B8/B2a/src/PrimaryGeneratorAction.cc
 
 CMakeFiles/exampleB2a.dir/src/PrimaryGeneratorAction.cc.i: cmake_force
@@ -241,7 +267,7 @@ CMakeFiles/exampleB2a.dir/src/PrimaryGeneratorAction.cc.s: cmake_force
 
 CMakeFiles/exampleB2a.dir/src/RunAction.cc.o: CMakeFiles/exampleB2a.dir/flags.make
 CMakeFiles/exampleB2a.dir/src/RunAction.cc.o: ../src/RunAction.cc
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/g2581902/geant4/examples/basic/B8/B2a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/exampleB2a.dir/src/RunAction.cc.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/g2581902/geant4/examples/basic/B8/B2a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/exampleB2a.dir/src/RunAction.cc.o"
 	/usr/bin/c++  $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -o CMakeFiles/exampleB2a.dir/src/RunAction.cc.o -c /home/g2581902/geant4/examples/basic/B8/B2a/src/RunAction.cc
 
 CMakeFiles/exampleB2a.dir/src/RunAction.cc.i: cmake_force
@@ -254,7 +280,7 @@ CMakeFiles/exampleB2a.dir/src/RunAction.cc.s: cmake_force
 
 CMakeFiles/exampleB2a.dir/src/SteppingAction.cc.o: CMakeFiles/exampleB2a.dir/flags.make
 CMakeFiles/exampleB2a.dir/src/SteppingAction.cc.o: ../src/SteppingAction.cc
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/g2581902/geant4/examples/basic/B8/B2a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/exampleB2a.dir/src/SteppingAction.cc.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/g2581902/geant4/examples/basic/B8/B2a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object CMakeFiles/exampleB2a.dir/src/SteppingAction.cc.o"
 	/usr/bin/c++  $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -o CMakeFiles/exampleB2a.dir/src/SteppingAction.cc.o -c /home/g2581902/geant4/examples/basic/B8/B2a/src/SteppingAction.cc
 
 CMakeFiles/exampleB2a.dir/src/SteppingAction.cc.i: cmake_force
@@ -267,7 +293,7 @@ CMakeFiles/exampleB2a.dir/src/SteppingAction.cc.s: cmake_force
 
 CMakeFiles/exampleB2a.dir/src/TrackerHit.cc.o: CMakeFiles/exampleB2a.dir/flags.make
 CMakeFiles/exampleB2a.dir/src/TrackerHit.cc.o: ../src/TrackerHit.cc
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/g2581902/geant4/examples/basic/B8/B2a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/exampleB2a.dir/src/TrackerHit.cc.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/g2581902/geant4/examples/basic/B8/B2a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building CXX object CMakeFiles/exampleB2a.dir/src/TrackerHit.cc.o"
 	/usr/bin/c++  $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -o CMakeFiles/exampleB2a.dir/src/TrackerHit.cc.o -c /home/g2581902/geant4/examples/basic/B8/B2a/src/TrackerHit.cc
 
 CMakeFiles/exampleB2a.dir/src/TrackerHit.cc.i: cmake_force
@@ -280,7 +306,7 @@ CMakeFiles/exampleB2a.dir/src/TrackerHit.cc.s: cmake_force
 
 CMakeFiles/exampleB2a.dir/src/TrackerSD.cc.o: CMakeFiles/exampleB2a.dir/flags.make
 CMakeFiles/exampleB2a.dir/src/TrackerSD.cc.o: ../src/TrackerSD.cc
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/g2581902/geant4/examples/basic/B8/B2a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object CMakeFiles/exampleB2a.dir/src/TrackerSD.cc.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/g2581902/geant4/examples/basic/B8/B2a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object CMakeFiles/exampleB2a.dir/src/TrackerSD.cc.o"
 	/usr/bin/c++  $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -o CMakeFiles/exampleB2a.dir/src/TrackerSD.cc.o -c /home/g2581902/geant4/examples/basic/B8/B2a/src/TrackerSD.cc
 
 CMakeFiles/exampleB2a.dir/src/TrackerSD.cc.i: cmake_force
@@ -299,9 +325,11 @@ exampleB2a_OBJECTS = \
 "CMakeFiles/exampleB2a.dir/src/DetectorConstruction.cc.o" \
 "CMakeFiles/exampleB2a.dir/src/DetectorMessenger.cc.o" \
 "CMakeFiles/exampleB2a.dir/src/EventAction.cc.o" \
+"CMakeFiles/exampleB2a.dir/src/G4MyAtimaFluctuations.cc.o" \
 "CMakeFiles/exampleB2a.dir/src/G4MyEmLivermorePhysics.cc.o" \
 "CMakeFiles/exampleB2a.dir/src/G4MyEmStandUtil.cc.o" \
 "CMakeFiles/exampleB2a.dir/src/G4MyIonFluctuations.cc.o" \
+"CMakeFiles/exampleB2a.dir/src/G4MyLindhardSorensenIonModel.cc.o" \
 "CMakeFiles/exampleB2a.dir/src/G4MyUniversalFluctuation.cc.o" \
 "CMakeFiles/exampleB2a.dir/src/G4MyionIonisation.cc.o" \
 "CMakeFiles/exampleB2a.dir/src/IonChargeInfo.cc.o" \
@@ -321,9 +349,11 @@ exampleB2a: CMakeFiles/exampleB2a.dir/src/ChargeStateTable.cc.o
 exampleB2a: CMakeFiles/exampleB2a.dir/src/DetectorConstruction.cc.o
 exampleB2a: CMakeFiles/exampleB2a.dir/src/DetectorMessenger.cc.o
 exampleB2a: CMakeFiles/exampleB2a.dir/src/EventAction.cc.o
+exampleB2a: CMakeFiles/exampleB2a.dir/src/G4MyAtimaFluctuations.cc.o
 exampleB2a: CMakeFiles/exampleB2a.dir/src/G4MyEmLivermorePhysics.cc.o
 exampleB2a: CMakeFiles/exampleB2a.dir/src/G4MyEmStandUtil.cc.o
 exampleB2a: CMakeFiles/exampleB2a.dir/src/G4MyIonFluctuations.cc.o
+exampleB2a: CMakeFiles/exampleB2a.dir/src/G4MyLindhardSorensenIonModel.cc.o
 exampleB2a: CMakeFiles/exampleB2a.dir/src/G4MyUniversalFluctuation.cc.o
 exampleB2a: CMakeFiles/exampleB2a.dir/src/G4MyionIonisation.cc.o
 exampleB2a: CMakeFiles/exampleB2a.dir/src/IonChargeInfo.cc.o
@@ -375,7 +405,7 @@ exampleB2a: /home/g2581902/geant4-install/lib/libG4clhep.so
 exampleB2a: /home/g2581902/geant4-install/lib/libG4ptl.so.3.0.0
 exampleB2a: /usr/lib/x86_64-linux-gnu/libtbb.so.2
 exampleB2a: CMakeFiles/exampleB2a.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/g2581902/geant4/examples/basic/B8/B2a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Linking CXX executable exampleB2a"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/g2581902/geant4/examples/basic/B8/B2a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Linking CXX executable exampleB2a"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/exampleB2a.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

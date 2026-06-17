@@ -76,7 +76,7 @@
 #include "G4MyionIonisation.hh"
 #include "G4IonParametrisedLossModel.hh"
 #include "G4NuclearStopping.hh"
-#include "G4LindhardSorensenIonModel.hh"
+#include "G4MyLindhardSorensenIonModel.hh"
 #include "G4AtimaEnergyLossModel.hh"
 #include "G4BetheBlochModel.hh"
 #include "G4BetheBlochIonGasModel.hh"
@@ -313,7 +313,7 @@ void G4MyEmLivermorePhysics::ConstructProcess()
   // generic ion
   particle = G4GenericIon::GenericIon();
   G4MyionIonisation* ionIoni = new G4MyionIonisation();
-   ionIoni->SetEmModel(new G4LindhardSorensenIonModel());
+   ionIoni->SetEmModel(new G4MyLindhardSorensenIonModel());
   // ionIoni->SetEmModel(new G4AtimaEnergyLossModel());
   // ionIoni->SetEmModel(new G4BetheBlochModel());
   // ionIoni->SetEmModel(new G4BetheBlochIonGasModel());

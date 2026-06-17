@@ -10,4 +10,4 @@
 #/process/em/lowestElectronEnergy 100 eV
 /run/setCut 0.01 mm
 
-/run/beamOn 5
+/run/beamOn 50000

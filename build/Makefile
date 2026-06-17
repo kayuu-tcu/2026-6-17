@@ -285,6 +285,33 @@ src/EventAction.cc.s:
 	$(MAKE) -f CMakeFiles/exampleB2a.dir/build.make CMakeFiles/exampleB2a.dir/src/EventAction.cc.s
 .PHONY : src/EventAction.cc.s
 
+src/G4MyAtimaFluctuations.o: src/G4MyAtimaFluctuations.cc.o
+
+.PHONY : src/G4MyAtimaFluctuations.o
+
+# target to build an object file
+src/G4MyAtimaFluctuations.cc.o:
+	$(MAKE) -f CMakeFiles/exampleB2a.dir/build.make CMakeFiles/exampleB2a.dir/src/G4MyAtimaFluctuations.cc.o
+.PHONY : src/G4MyAtimaFluctuations.cc.o
+
+src/G4MyAtimaFluctuations.i: src/G4MyAtimaFluctuations.cc.i
+
+.PHONY : src/G4MyAtimaFluctuations.i
+
+# target to preprocess a source file
+src/G4MyAtimaFluctuations.cc.i:
+	$(MAKE) -f CMakeFiles/exampleB2a.dir/build.make CMakeFiles/exampleB2a.dir/src/G4MyAtimaFluctuations.cc.i
+.PHONY : src/G4MyAtimaFluctuations.cc.i
+
+src/G4MyAtimaFluctuations.s: src/G4MyAtimaFluctuations.cc.s
+
+.PHONY : src/G4MyAtimaFluctuations.s
+
+# target to generate assembly for a file
+src/G4MyAtimaFluctuations.cc.s:
+	$(MAKE) -f CMakeFiles/exampleB2a.dir/build.make CMakeFiles/exampleB2a.dir/src/G4MyAtimaFluctuations.cc.s
+.PHONY : src/G4MyAtimaFluctuations.cc.s
+
 src/G4MyEmLivermorePhysics.o: src/G4MyEmLivermorePhysics.cc.o
 
 .PHONY : src/G4MyEmLivermorePhysics.o
@@ -365,6 +392,33 @@ src/G4MyIonFluctuations.s: src/G4MyIonFluctuations.cc.s
 src/G4MyIonFluctuations.cc.s:
 	$(MAKE) -f CMakeFiles/exampleB2a.dir/build.make CMakeFiles/exampleB2a.dir/src/G4MyIonFluctuations.cc.s
 .PHONY : src/G4MyIonFluctuations.cc.s
+
+src/G4MyLindhardSorensenIonModel.o: src/G4MyLindhardSorensenIonModel.cc.o
+
+.PHONY : src/G4MyLindhardSorensenIonModel.o
+
+# target to build an object file
+src/G4MyLindhardSorensenIonModel.cc.o:
+	$(MAKE) -f CMakeFiles/exampleB2a.dir/build.make CMakeFiles/exampleB2a.dir/src/G4MyLindhardSorensenIonModel.cc.o
+.PHONY : src/G4MyLindhardSorensenIonModel.cc.o
+
+src/G4MyLindhardSorensenIonModel.i: src/G4MyLindhardSorensenIonModel.cc.i
+
+.PHONY : src/G4MyLindhardSorensenIonModel.i
+
+# target to preprocess a source file
+src/G4MyLindhardSorensenIonModel.cc.i:
+	$(MAKE) -f CMakeFiles/exampleB2a.dir/build.make CMakeFiles/exampleB2a.dir/src/G4MyLindhardSorensenIonModel.cc.i
+.PHONY : src/G4MyLindhardSorensenIonModel.cc.i
+
+src/G4MyLindhardSorensenIonModel.s: src/G4MyLindhardSorensenIonModel.cc.s
+
+.PHONY : src/G4MyLindhardSorensenIonModel.s
+
+# target to generate assembly for a file
+src/G4MyLindhardSorensenIonModel.cc.s:
+	$(MAKE) -f CMakeFiles/exampleB2a.dir/build.make CMakeFiles/exampleB2a.dir/src/G4MyLindhardSorensenIonModel.cc.s
+.PHONY : src/G4MyLindhardSorensenIonModel.cc.s
 
 src/G4MyUniversalFluctuation.o: src/G4MyUniversalFluctuation.cc.o
 
@@ -636,6 +690,9 @@ help:
 	@echo "... src/EventAction.o"
 	@echo "... src/EventAction.i"
 	@echo "... src/EventAction.s"
+	@echo "... src/G4MyAtimaFluctuations.o"
+	@echo "... src/G4MyAtimaFluctuations.i"
+	@echo "... src/G4MyAtimaFluctuations.s"
 	@echo "... src/G4MyEmLivermorePhysics.o"
 	@echo "... src/G4MyEmLivermorePhysics.i"
 	@echo "... src/G4MyEmLivermorePhysics.s"
@@ -645,6 +702,9 @@ help:
 	@echo "... src/G4MyIonFluctuations.o"
 	@echo "... src/G4MyIonFluctuations.i"
 	@echo "... src/G4MyIonFluctuations.s"
+	@echo "... src/G4MyLindhardSorensenIonModel.o"
+	@echo "... src/G4MyLindhardSorensenIonModel.i"
+	@echo "... src/G4MyLindhardSorensenIonModel.s"
 	@echo "... src/G4MyUniversalFluctuation.o"
 	@echo "... src/G4MyUniversalFluctuation.i"
 	@echo "... src/G4MyUniversalFluctuation.s"
